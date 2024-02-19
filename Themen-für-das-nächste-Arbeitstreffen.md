@@ -2,5 +2,5 @@
 
 
 **Treffen am 21.02.2024 (Protokoll: MP)**
-1. Zoom-Chat-Gruppe einrichten
-2. Eintrag
+1. Aktuelles
+2. Zoom-Chat-Gruppe einrichten
