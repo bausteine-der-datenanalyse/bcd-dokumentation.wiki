@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 28.02.2024 (Protokoll: FB)**
+Teilnehmer:
+1. Aktuelles
+
 
 **Treffen am 21.02.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
@@ -12,4 +16,4 @@ Teilnehmer: FB, MF, MP
      * Lösung elegant: Einbindung des Spiels in JavaScript aus dem CC-BY Repositorium <https://github.com/krisb1220/minesweeper> --> Lohnt aber nur, wenn es wenig Aufwand macht.
 4. Verfahren für Formatvorlage / Styleguide
 * MP erarbeitet eine erste Vorlage, die dann in der Gruppe abgestimmt / weiterbearbeitet und dann im Projekttreffen vorgestellt wird
-* * Bereitstellung via GitHub
+     * Bereitstellung via GitHub
