@@ -1,11 +1,13 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 **Treffen am 28.02.2024 (Protokoll: FB)**
+
 Teilnehmer:
 1. Aktuelles
 
 
 **Treffen am 21.02.2024 (Protokoll: MP)**
+
 Teilnehmer: FB, MF, MP
 1. Aktuelles
 2. Zoom-Chat-Gruppe einrichten (erledigt)
