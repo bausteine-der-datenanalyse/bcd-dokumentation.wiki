@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 28.02.2024 (Protokoll: FB)**
+**Treffen am 06.03.2024 (Protokoll: FB)**
 
 Teilnehmer:
 1. Aktuelles
