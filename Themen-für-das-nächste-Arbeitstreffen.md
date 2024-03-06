@@ -2,8 +2,18 @@
 
 **Treffen am 06.03.2024 (Protokoll: FB)**
 
-Teilnehmer:
+Teilnehmer: FB, MF, MP
 1. Aktuelles
+2. Soll das PDD in das Wiki überführt werden?
+3. Handreichungen zu einzelnen Bausteinen erstellen / Vollständiges PDF als Handreichung für Lernende deklarieren?
+4. Ersteindruck: Typst keine sinnvolle Alternative zur LaTeX PDF-Erstellung
+5. Erstellung von interaktiven Aufgaben : 
+     * Möglich für R-Code mithilfe von Extension webR https://github.com/coatless/quarto-webr
+     * (noch) keine Möglichkeit für python
+6. Serifenlose Schriften verwenden für Barrierefreiheit
+
+
+
 
 
 **Treffen am 21.02.2024 (Protokoll: MP)**
