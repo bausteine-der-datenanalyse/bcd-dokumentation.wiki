@@ -4,6 +4,7 @@
 
 Teilnehmer: ...
 1. Aktuelles
+2. Erster Entwurf Styleguide
 
 
 **Treffen am 06.03.2024 (Protokoll: FB)**
