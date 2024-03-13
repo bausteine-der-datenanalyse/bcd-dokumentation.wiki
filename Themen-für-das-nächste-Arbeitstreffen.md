@@ -1,11 +1,28 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 13.03.2024 (Protokoll: MF)**
+**Treffen am 20.03.2024 (Protokoll: MP)**
 
 Teilnehmer: ...
 1. Aktuelles
-2. Erster Entwurf Styleguide
 
+
+***
+
+**Treffen am 13.03.2024 (Protokoll: MF)**
+
+Teilnehmer: FB, MF, MP
+1. Aktuelles
+* Zoom löscht je nach Accountart die Chatnachrichten nach 7 bzw. 14 Tagen. Es wird nochmal nach permanenter 
+Verängerung gefragt.
+2. Erster Entwurf Styleguide
+* Maik stellt aktuellen Stand des Styleguides vor. Muss von Florian und Marc gesichtet 
+und ergänzt (z.B. Codeblöcke) werden. Marc fängt an mit Sichtung und leitet Dokument dann an Florian weiter.
+3. Callout-Boxen
+* Marc stellt kurz vor das callout-Boxen nur mit Hilfe von Filtern zu implementieren sind und Forderungen 
+nach einer vereinfachten Lösungen stetig in github eintrudeln.
+4. Besprechungstermin für pdd Dokument noch offen.
+
+***
 
 **Treffen am 06.03.2024 (Protokoll: FB)**
 
@@ -19,9 +36,7 @@ Teilnehmer: FB, MF, MP
      * (noch) keine Möglichkeit für python
 6. Serifenlose Schriften verwenden für Barrierefreiheit
 
-
-
-
+***
 
 **Treffen am 21.02.2024 (Protokoll: MP)**
 
