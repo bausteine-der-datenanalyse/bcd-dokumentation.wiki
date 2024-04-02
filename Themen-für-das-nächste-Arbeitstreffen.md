@@ -1,12 +1,10 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 03.04.2024 (Protokoll: ) **
+**Treffen am 03.04.2024 (Protokoll: MP) **
+Teilnehmer: ...
 
 Themen FB : GitHub Actions, Desktop Clients und Mergen
 
-**Treffen am 20.03.2024 (Protokoll: MP)**
-
-Teilnehmer: ...
 1. Aktuelles
 2. Styleguide
 * Umgang mit dekorativen Grafiken (Lizenzhinweis)
