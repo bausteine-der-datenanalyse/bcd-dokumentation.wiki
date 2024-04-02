@@ -10,6 +10,7 @@ Teilnehmer: ...
 1. Aktuelles
 2. Styleguide
 * Umgang mit dekorativen Grafiken (Lizenzhinweis)
+
 ![grafik](https://github.com/lu-kas/BCD/assets/159253291/683f65fa-21c7-4835-ae5e-fdf998eab7d1)
 
 ***
