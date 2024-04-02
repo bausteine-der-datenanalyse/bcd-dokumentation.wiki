@@ -10,6 +10,7 @@ Themen FB : GitHub Actions, Desktop Clients und Mergen
 * Umgang mit dekorativen Grafiken (Lizenzhinweis)
 
 ![grafik](https://github.com/lu-kas/BCD/assets/159253291/683f65fa-21c7-4835-ae5e-fdf998eab7d1)
+
 3. Quarto Profiles
 - https://quarto.org/docs/projects/profiles.html
 
