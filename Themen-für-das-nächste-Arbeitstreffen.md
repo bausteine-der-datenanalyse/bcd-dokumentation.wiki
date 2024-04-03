@@ -21,8 +21,7 @@ Teilnehmer: FB, MF, MP
   * Dadurch wird das Quellenverzeichnis nicht mit inhaltlich unbedeutenden Quellen gefüllt
 * MF hat den Styleguide gepusht unter BCD Styleguide --> FB übernimmt
 
-3. Quarto Profiles
-- https://quarto.org/docs/projects/profiles.html
+3. Quarto Profiles https://quarto.org/docs/projects/profiles.html
 * MF: Man kann verschiedene YAML-Dateien definieren, z. B. für ein Buch mit mehreren Kapiteln. Dann kann man sich ein Buch mit ausgewählten Kapiteln erstellen lassen. Ebenfalls ist es möglich, verschiedene Variablen zu übergeben, um z. B. nur R-Code rendern zu lassen, etwa um einen Kurs Datenanalyse mit R zu erstellen.
   * MP: Problematisch bleiben dann die Formulierung in den Texten, z. B.: „Im Folgenden finden Sie ein Beispiel für R und Python“ (auch: Querverweise auf andere Bausteine)
 
