@@ -1,18 +1,41 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 **Treffen am 03.04.2024 (Protokoll: MP)**
-Teilnehmer: ...
+Teilnehmer: FB, MF, MP
 
 Themen FB : GitHub Actions, Desktop Clients und Mergen
 
 1. Aktuelles
+* FB ist mit Kapiteln 1 und 2 des Skripts von MB fertig
+  * die optische Gestaltung wird noch abgestimmt
+  * Der Block zu Wahrscheinlichkeitstheorie wird mglw. verschoben
+
 2. Styleguide
-* Umgang mit dekorativen Grafiken (Lizenzhinweis)
+* Umgang mit dekorativen Grafiken: Lizenzhinweis nach TULLU-Regel in Div ::: {.border}
 
 ![grafik](https://github.com/lu-kas/BCD/assets/159253291/683f65fa-21c7-4835-ae5e-fdf998eab7d1)
 
+  * Dadurch wird das Quellenverzeichnis nicht mit inhaltlich unbedeutenden Quellen gefüllt
+* MF hat den Styleguide gepusht unter BCD Styleguide --> FB übernimmt
+
 3. Quarto Profiles
 - https://quarto.org/docs/projects/profiles.html
+* MF: Man kann verschiedene YAML-Dateien definieren, z. B. für ein Buch mit mehreren Kapiteln. Dann kann man sich ein Buch mit ausgewählten Kapiteln erstellen lassen. Ebenfalls ist es möglich, verschiedene Variablen zu übergeben, um z. B. nur R-Code rendern zu lassen, etwa um einen Kurs Datenanalyse mit R zu erstellen.
+  * MP: Problematisch bleiben dann die Formulierung in den Texten, z. B.: „Im Folgenden finden Sie ein Beispiel für R und Python“ (auch: Querverweise auf andere Bausteine)
+
+4. Beschreibbares Textfeld: H5P-Element exportable text area kann nicht in tabset panel integriert werden
+* MF: HTML-Textfeld geht  
+<textarea id=“test” name=“test” rows="4" cols="50"></textarea>
+
+5. GitHub Actions, Desktop Clients und Mergen
+* In VS Code kann man sich in GitHub einloggen – da kann man alle Aktionen für GitHub auswählen
+* Mit RStudio muss man den Client benutzen.
+  * Wenn eine Datei mehrfach parallel bearbeitet wird, müssen die Änderungen gemerged werden – das war nach den Erfahrungen von FB nicht so einfach
+  * MF: Es hat sich bewährt, auf verschiedenen Branches zu arbeiten.
+    * Main Branch:  das, was die Leute später sehen und nie kaputt gehen sollte
+    * 2 Development Branches für Florian und Matthias, auf denen gearbeitet wird und deren Entwicklungen regelmäßig in den Main Branch gemerged werden.
+  * MF: Im GitHub-Ordner werden die Branches zusammen gespeichert. Um in einen anderen Development Branch zu schauen, muss der eigene Development Branch vorher gepusht werden.
+  * MF: Bei Arbeitsbeginn sollte zunächst GitPull ausgeführt werden, um den aktuellen Stand vom Repo lokal zu holen. Vorher kann mit GitStatus geprüft werden, ob die lokale Version niedriger ist als die im Repo.
 
 ***
 
