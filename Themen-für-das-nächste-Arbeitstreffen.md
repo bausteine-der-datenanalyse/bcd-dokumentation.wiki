@@ -27,6 +27,7 @@ Themen FB : GitHub Actions, Desktop Clients und Mergen
 * MF: HTML-Textfeld geht  
 <textarea id=“test” name=“test” rows="4" cols="50"></textarea>
 
+
 5. GitHub Actions, Desktop Clients und Mergen
 * In VS Code kann man sich in GitHub einloggen – da kann man alle Aktionen für GitHub auswählen
 * Mit RStudio muss man den Client benutzen.
