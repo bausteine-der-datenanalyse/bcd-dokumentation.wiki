@@ -1,9 +1,12 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 10.04.2024 (Protokoll: FB)**
+Teilnehmer: ...
+
+1. Aktuelles
+
 **Treffen am 03.04.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
-
-Themen FB : GitHub Actions, Desktop Clients und Mergen
 
 1. Aktuelles
 * FB ist mit Kapiteln 1 und 2 des Skripts von MB fertig
