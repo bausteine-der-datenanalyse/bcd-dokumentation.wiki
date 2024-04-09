@@ -5,6 +5,7 @@ Teilnehmer: ...
 
 1. Aktuelles
 2. Git für Dummies
+3. Migration von diesem Wiki zu bausteine-der-datenanalyse/bcd-dokumentation (Marc)
 
 **Treffen am 03.04.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
