@@ -4,6 +4,7 @@
 Teilnehmer: ...
 
 1. Aktuelles
+2. Git für Dummies
 
 **Treffen am 03.04.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
