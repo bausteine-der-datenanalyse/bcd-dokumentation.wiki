@@ -1,11 +1,20 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 **Treffen am 10.04.2024 (Protokoll: FB)**
-Teilnehmer: ...
+Teilnehmer: FB, MF, MP
 
 1. Aktuelles
 2. Git für Dummies
+* MP hat git grundlegend verstanden
 3. Migration von diesem Wiki zu bausteine-der-datenanalyse/bcd-dokumentation (Marc)
+* Wiki umziehen zur Organisation. BCD-Dokumentation erstellen: Agendapunkt für Projektreffen am 11.04.
+* Dieses Repository redundant/komplett löschen?
+4. Stand der Pilotbausteine
+* MP plant  nächster Woche mit einer ersten vorstellbare Version und Testung der SHK : 
+  * Momentane Arbeit Flussdiagramme mit mermaid
+  * Aufpassen bei Syntax und Kommentaren
+  * Theme von mermaid immer in quarto anpassen
+
 
 **Treffen am 03.04.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
