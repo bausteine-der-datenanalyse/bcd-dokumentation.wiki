@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 10.04.2024 (Protokoll: MF)**
+**Treffen am 17.04.2024 (Protokoll: MF)**
 Teilnehmer: ...
 
 ***
