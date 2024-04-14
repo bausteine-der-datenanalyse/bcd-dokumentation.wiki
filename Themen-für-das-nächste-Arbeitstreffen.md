@@ -1,5 +1,10 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 10.04.2024 (Protokoll: MF)**
+Teilnehmer: ...
+
+***
+
 **Treffen am 10.04.2024 (Protokoll: FB)**
 Teilnehmer: FB, MF, MP
 
@@ -15,6 +20,7 @@ Teilnehmer: FB, MF, MP
   * Aufpassen bei Syntax und Kommentaren
   * Theme von mermaid immer in quarto anpassen
 
+***
 
 **Treffen am 03.04.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
