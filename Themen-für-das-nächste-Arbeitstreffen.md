@@ -2,6 +2,9 @@
 
 **Treffen am 24.04.2024 (Protokoll: MF)**
 Teilnehmer: ...
+1. Aktuelles
+2. Styleguide
+3. GitHub Push eines neuen Repos (Pseudocode)
 
 ***
 
