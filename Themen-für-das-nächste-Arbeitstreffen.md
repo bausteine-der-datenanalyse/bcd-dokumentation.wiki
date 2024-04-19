@@ -5,6 +5,7 @@ Teilnehmer: ...
 1. Aktuelles
 2. Styleguide
 3. GitHub Push eines neuen Repos (Pseudocode)
+4. Vorplanung Werkzeugbaustein BOW/DO Python
 
 ***
 
