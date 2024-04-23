@@ -6,6 +6,7 @@ Teilnehmer: ...
 2. Styleguide
 3. GitHub Push eines neuen Repos (Pseudocode)
 4. Vorplanung Werkzeugbaustein BOW/DO Python
+5. Wie sieht die Organisation bei den anderen jetzt aus? (Marc)
 
 ***
 
