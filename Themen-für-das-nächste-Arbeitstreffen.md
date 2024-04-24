@@ -12,16 +12,16 @@ Teilnehmer: FB, MF, MP
   - Maik teilt mit, dass studentische Hilfskraft Pilotbaustein durchgearbeitet hat. Anmerkung kleine Beispielaufgaben in regelmäßigen Abständen einbinden, da sonst Übungsaufgaben nur am Ende kommen -> zu lang bis Wissen abgefragt wird.
   - Marc teilt mit, dass Frontseite der Organisation nun schicker aussieht (keine Einrichteseite mehr und Titel angepasst)
 2. Styleguide
-  - Marc schlägt Änderung vor für Vektrographiken. Quarto kann automatisch SVG in PDF umwandeln. Dazu muss aber Dateiendung .svg an Datei beibehalten werden und librsvg installiert sein. Marc kümmert sich um Änderung des Styleguides.
+  - Marc schlägt Änderung vor für Vektrographiken. Quarto kann automatisch SVG in PDF umwandeln ([Quarto](https://quarto.org/docs/prerelease/1.3/pdf.html)). Dazu muss aber Dateiendung .svg an Datei beibehalten werden und librsvg installiert sein. Marc kümmert sich um Änderung des Styleguides.
   - Maik fügt Zitiervorschlag zu Stylguide hinzu
   - CSS-Hinweis kann aus Styleguide entfernt werden
   - yml Option: engine Knitr braucht zusätzlichen Kommentar
   - Tabsets Beispiel sollte nicht für unterschiedliche Programmiersprachen sein (Python und R wird ja getrennt gehandhabt) sondern allgemein gehalten werden.
   - Optionen für Codeblöcke sind soweit vollständig und werden aber ergänzt sollten weitere Optionen benötigt werden.
 3. GitHub Push eines neuen Repos (Pseudocode)
-  - Unklar wie Bausteine in Github abgelegt werden. Maik lädt Testbaustein hoch, damit andere diesen schonmal einsehen können. maik wird diesen Baustein aber noch aktualisieren. Gemeinsames pushen des Repositorys.
+  - Unklar wie Bausteine in Github abgelegt werden. Maik lädt Testbaustein hoch, damit andere diesen schonmal einsehen können. Maik wird diesen Baustein aber noch aktualisieren. Gemeinsames pushen des Repositorys.
 4. Vorplanung Werkzeugbaustein BOW/DO Python
-  - Marc hat mit numpy-Baustein begonnen und Maik setzt sich an Energiedatenanalyse-Baustein sobald Pseudocode fertig ist. 
+  - Marc hat mit numpy-Baustein "begonnen" und Maik setzt sich an Energiedatenanalyse-Baustein sobald Pseudocode fertig ist. 
 
 ***
 
