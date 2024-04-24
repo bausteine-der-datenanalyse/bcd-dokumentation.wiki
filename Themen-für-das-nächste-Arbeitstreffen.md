@@ -13,7 +13,7 @@ Teilnehmer: FB, MF, MP
   - Marc teilt mit, dass Frontseite der Organisation nun schicker aussieht (keine Einrichteseite mehr und Titel angepasst)
 2. Styleguide
   - Marc schlägt Änderung vor für Vektrographiken. Quarto kann automatisch SVG in PDF umwandeln. Dazu muss aber Dateiendung .svg an Datei beibehalten werden und librsvg installiert sein. Marc kümmert sich um Änderung des Styleguides.
-  - Maik fügt Zitiervorschlag vor.
+  - Maik fügt Zitiervorschlag zu Stylguide hinzu
   - CSS-Hinweis kann aus Styleguide entfernt werden
   - yml Option: engine Knitr braucht zusätzlichen Kommentar
   - Tabsets Beispiel sollte nicht für unterschiedliche Programmiersprachen sein (Python und R wird ja getrennt gehandhabt) sondern allgemein gehalten werden.
