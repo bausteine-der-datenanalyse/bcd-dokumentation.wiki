@@ -4,6 +4,10 @@
 Teilnehmer: ...
 1. Aktuelles
 
+2. Bug, Feature oder User Error: Quarto Commits für Anfänger
+  - Mermaid im Callout Block und als nicht erstes Panel im panel-tabset
+  - Einbindung mehrerer html-Dateien
+
 ***
 
 **Treffen am 24.04.2024 (Protokoll: MF)**
