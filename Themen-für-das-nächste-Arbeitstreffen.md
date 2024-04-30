@@ -4,8 +4,9 @@
 Teilnehmer: ...
 1. Aktuelles
 
-2. Bug, Feature oder User Error: Quarto Commits für Anfänger
+2. Bug, Feature oder User Error: Quarto Issues für Anfänger
   - Mermaid im Callout Block und als nicht erstes Panel im panel-tabset
+  - Mermaid in R-Codezelle
   - Einbindung mehrerer html-Dateien
 
 ***
