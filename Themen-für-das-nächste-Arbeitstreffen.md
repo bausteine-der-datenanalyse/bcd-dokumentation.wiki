@@ -8,6 +8,7 @@ Teilnehmer: ...
   - Mermaid im Callout Block und als nicht erstes Panel im panel-tabset
   - Mermaid in R-Codezelle
   - Einbindung mehrerer html-Dateien
+  - Lokalisierung von Querverweisen auf Callout-Blocks (nte-title, nte-prefix usw.)
 
 ***
 
