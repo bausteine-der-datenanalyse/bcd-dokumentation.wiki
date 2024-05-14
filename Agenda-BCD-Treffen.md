@@ -12,6 +12,8 @@
 
 2. "neuer" (Methoden-)Baustein: Einlesen strukturierter Datensätze (FHD)
 
+  * Strategien der Fehlersuche und -bereinigung
+
   * 2-dimensionale Datensätze
 
     * Datentypen (numerisch, character, factor, boolean, ... ergänzen)
