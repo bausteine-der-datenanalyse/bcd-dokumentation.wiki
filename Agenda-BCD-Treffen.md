@@ -27,6 +27,3 @@
     * räumliche Daten (z. B. NetCDF)
 
     * Mögliches Beispiel: 6-dimensionaler Datensatz LISOTD_HRFC_V2.3.2015 0.5 Grad.nc (Blitzdaten der NASA)
-
-
-3. Absprache Vorgehen: Programmierbeispiele R + Python ausarbeiten und später in die Werkzeugbausteine verschieben?!
