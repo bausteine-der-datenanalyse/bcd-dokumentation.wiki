@@ -14,7 +14,7 @@
 
   * 2-dimensionale Datensätze
 
-    * Datentypen (numerisch, character, factor, ... ergänzen)
+    * Datentypen (numerisch, character, factor, boolean, ... ergänzen)
 
     * Einlesen und Umformen von Datumsformaten
 
