@@ -14,13 +14,15 @@
 
   * 2-dimensionale Datensätze
 
+    * Datentypen (numerisch, character, factor, ... ergänzen)
+
     * Einlesen und Umformen von Datumsformaten
 
       * deutsche / englische Datumsformate
 
       * Umgang mit irregulären Datumsformaten (Datensatz des S&P500 mit Monatsdaten von 1871 bis 2024 von Robert Shiller <https://shillerdata.com/>)
 
-    * Datentypen (numerisch, character, factor, ... ergänzen)
+    * Einlesen und Umformen von long- und wide-Format
 
   * 3- und mehrdimensionale Datensätze
   
