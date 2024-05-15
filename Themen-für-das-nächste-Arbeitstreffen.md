@@ -11,7 +11,7 @@ Teilnehmer: FB, MF, MP
 1. Aktuelles
 
 2. Bug, Feature oder User Error: Quarto Issues für Anfänger
-  - Mermaid geht nicht im Callout Block 
+  - Mermaid geht nicht im Callout Block https://github.com/quarto-dev/quarto-cli/issues/9677
   - Mermaid geht nur als erstes Panel im panel-tabset, engine stürzt ansonsten ab
     - Ein ähnlicher Fall ist schon offen: 5145  
       <https://github.com/quarto-dev/quarto-cli/issues/5145>
