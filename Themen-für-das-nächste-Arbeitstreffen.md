@@ -1,16 +1,29 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 **Treffen am 15.05.2024 (Protokoll: MP)**
-Teilnehmer: ...
+Teilnehmer: FB, MF, MP
 1. Aktuelles
 
 2. Bug, Feature oder User Error: Quarto Issues für Anfänger
-  - Mermaid im Callout Block und als nicht erstes Panel im panel-tabset
-  - Mermaid in R-Codezelle
+  - Mermaid geht nicht im Callout Block 
+  - Mermaid geht nur als erstes Panel im panel-tabset, engine stürzt ansonsten ab
+    - Ein ähnlicher Fall ist schon offen: 5145  
+      <https://github.com/quarto-dev/quarto-cli/issues/5145>
+    Hier werden die Diagramme aber abgeschnitten
+    - 9031 „mermaid diagrams do not render inside a tabset”  
+      <https://github.com/quarto-dev/quarto-cli/issues/9031>  
+      Hier geht es darum, dass mermaid nicht rendert
+
+  - Mermaid in R-Codezelle (in panel-tabset)
   - Einbindung mehrerer html-Dateien
   - Lokalisierung von Querverweisen auf Callout-Blocks (nte-title, nte-prefix usw.)
+    - bereits offen unter 8281 <https://github.com/quarto-dev/quarto-cli/issues/8281>
 
-***
+Vorgehen allgemein: 
+  - Testen mit der aktuellen Quarto-Version, auf der Quarto-GitHub-page <https://github.com/quarto-dev/quarto-cli> gucken, ob schon jemand issues und discussions ein ähnliches Problem angemerkt hat (auch is:open entfernen, falls es schon ein gefixtes Problem gibt)
+  - Meldung via Issues - New Issue - Bug report 
+  - Code um den Fehler zu reproduzieren + Umgebung angeben + Quarto check ausführen
+
 
 **Treffen am 24.04.2024 (Protokoll: MF)**
 Teilnehmer: FB, MF, MP
