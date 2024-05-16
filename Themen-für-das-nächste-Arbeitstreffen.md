@@ -13,11 +13,9 @@ Teilnehmer: FB, MF, MP
 2. Bug, Feature oder User Error: Quarto Issues für Anfänger
   - _Mermaid geht nicht im Callout Block https://github.com/quarto-dev/quarto-cli/issues/9677_
   - Mermaid geht nur als erstes Panel im panel-tabset, engine stürzt ansonsten ab
-    - Ein ähnlicher Fall ist schon offen: 5145  
+    - Ein ähnlicher Fall ist schon offen (Hier werden die Diagramme aber abgeschnitten.): 5145  
       <https://github.com/quarto-dev/quarto-cli/issues/5145>
       - im Kommentar https://github.com/quarto-dev/quarto-cli/issues/5145#issuecomment-2114276722 gemeldet
-
-      Hier werden die Diagramme aber abgeschnitten
     - 9031 „mermaid diagrams do not render inside a tabset”  
       <https://github.com/quarto-dev/quarto-cli/issues/9031>  
       Hier geht es darum, dass mermaid nicht rendert
