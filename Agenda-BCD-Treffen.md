@@ -10,9 +10,15 @@
 
 1. Ordnerstruktur finalisieren! (LA, MB)
 
-2. Librsvg
+2. Technische Umsetzung Python- und R-Skripte für Methoden- und Anwendungsbausteine
 
-3. "neuer" (Methoden-)Baustein: Einlesen strukturierter Datensätze (FHD)
+  * Python: JupyterNotebook
+
+  * R: auch JupyterNotebook?!
+
+3. Librsvg
+
+4. "neuer" (Methoden-)Baustein: Einlesen strukturierter Datensätze (FHD)
 
   * Strategien der Fehlersuche und -bereinigung
 
@@ -34,4 +40,4 @@
 
     * Mögliches Beispiel: 6-dimensionaler Datensatz LISOTD_HRFC_V2.3.2015 0.5 Grad.nc (Blitzdaten der NASA)
 
-4. nächster Termin
+5. nächster Termin
