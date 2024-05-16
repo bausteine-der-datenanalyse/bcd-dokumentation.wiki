@@ -22,6 +22,7 @@ Teilnehmer: FB, MF, MP
 
   - Mermaid in R-Codezelle (in panel-tabset) <https://github.com/quarto-dev/quarto-cli/issues/9693>
   - Einbindung mehrerer html-Dateien
+    - 2 minimale, aus Text bestehende HTML-Dateien lassen sich problemslos einbinden. Es liegt also an den komplexen H5P-Dateien, womit die Quarto-Leute wohl nicht helfen können (auch angesichts des backlogs)
   - Lokalisierung von Querverweisen auf Callout-Blocks (nte-title, nte-prefix usw.)
     - bereits offen unter 8281 <https://github.com/quarto-dev/quarto-cli/issues/8281>
 
