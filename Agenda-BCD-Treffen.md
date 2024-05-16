@@ -10,7 +10,9 @@
 
 1. Ordnerstruktur finalisieren! (LA, MB)
 
-2. "neuer" (Methoden-)Baustein: Einlesen strukturierter Datensätze (FHD)
+2. Librsvg
+
+3. "neuer" (Methoden-)Baustein: Einlesen strukturierter Datensätze (FHD)
 
   * Strategien der Fehlersuche und -bereinigung
 
@@ -32,4 +34,4 @@
 
     * Mögliches Beispiel: 6-dimensionaler Datensatz LISOTD_HRFC_V2.3.2015 0.5 Grad.nc (Blitzdaten der NASA)
 
-3. nächster Termin
+4. nächster Termin
