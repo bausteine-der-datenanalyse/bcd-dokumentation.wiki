@@ -2,9 +2,13 @@
 
 
 **Treffen am 29.05.2024 (Protokoll: FB)**
-Teilnehmer: ...
+Teilnehmer: FB, MF, MP
 1. Aktuelles
-
+2. Verständnisfrage von FB zum Kanban-Board bei fertigen Bausteine, die noch Referenzen zu noch nicht erstellten Inhalten benötigen.
+  - MF und MP sagen Baustein als fertig deklarieren und dann neues To-Do mit Referenzen erstellen
+3. Datensätze einlesen in R und Python als Bausteine getrennt oder gemeinsam?
+  - vermutlich zuerst getrennt und dann später kombinieren
+4. Numpy-Baustein von MF kurz vor Fertigstellung und wird als eigenes repository bald hochgeladen.
 
 **Treffen am 15.05.2024 (Protokoll: MP)**
 Teilnehmer: FB, MF, MP
