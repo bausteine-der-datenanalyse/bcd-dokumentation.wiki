@@ -1,5 +1,8 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 12.06.2024 (Protokoll: MP)**
+1. Aktuelles
+2. Farbpalette standardisieren (Python und R, hauptsache barrierefrei)?
 
 **Treffen am 29.05.2024 (Protokoll: FB)**
 Teilnehmer: FB, MF, MP
