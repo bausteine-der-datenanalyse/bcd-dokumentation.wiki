@@ -3,6 +3,8 @@
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
 2. Farbpalette standardisieren (Python und R, hauptsache barrierefrei)?
+  - Florian verwendet aktuell: https://ggplot2.tidyverse.org/reference/scale_viridis.html
+  - Gibt es die auch in Python?
 3. Zweisprachigkeit Python und R?!
 
 **Treffen am 29.05.2024 (Protokoll: FB)**
