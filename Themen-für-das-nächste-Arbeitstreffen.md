@@ -3,6 +3,7 @@
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
 2. Farbpalette standardisieren (Python und R, hauptsache barrierefrei)?
+3. Zweisprachigkeit Python und R?!
 
 **Treffen am 29.05.2024 (Protokoll: FB)**
 Teilnehmer: FB, MF, MP
