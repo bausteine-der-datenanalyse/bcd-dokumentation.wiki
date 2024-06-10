@@ -2,7 +2,12 @@
 
 **Agenda**
 
-1. 
+1. Pilotbausteine vorstellen
+
+- w-Pseudocode (MP)
+
+- m- Grundlagen der Statistik
+
 
 **Treffen am 17.05.2024 (Online)** 
 
