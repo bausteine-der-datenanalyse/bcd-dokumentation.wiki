@@ -6,7 +6,7 @@
 
 - w-Pseudocode (MP)
 
-- m- Grundlagen der Statistik (FB)
+- m-Grundlagen der Statistik (FB)
 
 
 **Treffen am 17.05.2024 (Online)** 
