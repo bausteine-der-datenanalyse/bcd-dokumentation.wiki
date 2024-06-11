@@ -10,6 +10,8 @@
 
 2. Sebastian Seipel bei Rocket.Chat BCD aufnehmen
 
+3. Nächster Termin
+
 
 **Treffen am 17.05.2024 (Online)** 
 
