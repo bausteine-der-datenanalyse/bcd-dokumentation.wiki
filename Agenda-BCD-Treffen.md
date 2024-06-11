@@ -8,6 +8,8 @@
 
 - m-Grundlagen der Statistik (FB)
 
+2. Sebastian Seipel bei Rocket.Chat BCD aufnehmen
+
 
 **Treffen am 17.05.2024 (Online)** 
 
