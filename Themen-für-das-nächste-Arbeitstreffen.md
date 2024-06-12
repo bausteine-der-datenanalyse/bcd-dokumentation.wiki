@@ -1,12 +1,22 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 19.06.2024 (Protokoll: MF)**
+1. Aktuelles
+
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
+  - Marc hat den NumPy-Baustein hochgeladen.
 2. Farbpalette standardisieren (Python und R, hauptsache barrierefrei)?
   - Florian verwendet aktuell: https://ggplot2.tidyverse.org/reference/scale_viridis.html
-  - Gibt es die auch in Python?
+  - Diese ist seit Version 2.0 die default colormap in matplotlib.
+  - Die Farbpalette soll Farbenblindheit entsprechen, das entspricht aber nicht dem Empfinden von MP
+  - Probieren, ob einfarbige Paletten wie "Blues" besser funktionieren. Diese können bei Bedarf um eine weitere Palette wie "Reds" erweitert werden.
 3. Querverweise im Text - Gestaltungsoptionen (Hyperlink?).
+  - Hyperlinks klappen nur, wenn das Zielrepo Teil des Buches ist.
+  - Querverweise in _voraussetzungen.md sammeln --> ggf. Skript erstellen, dass die Zielkapitel mit in ein Projekt holt bzw. einen Hinweis darauf ausgibt. 
 4. Zweisprachigkeit Python und R?!
+  - Erst mal alles in der jeweiligen Sprache bauen und dann muss man sich im Dreierteam absprechen, wie die Übersetzung umgesetzt wird.
+  - Für die englischsprachige Übersetzung muss vermutlich auch der Code überarbeitet werden (Variablenbezeichnungen)
 
 **Treffen am 29.05.2024 (Protokoll: FB)**
 Teilnehmer: FB, MF, MP
