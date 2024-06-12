@@ -8,6 +8,8 @@
 
 - m-Grundlagen der Statistik (FB)
 
+- w-python-numpy-grundlagen (MF)
+
 2. Sebastian Seipel bei Rocket.Chat BCD aufnehmen
 
 3. Nächster Termin
