@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 19.06.2024 (Protokoll: MF)**
+**Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
