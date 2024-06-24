@@ -3,6 +3,8 @@
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
 2. Vorgehensweise bei zu großen Rohdaten für Github?
+  * MP: Option geteilter Sciebo-Ordner <https://hochschulcloud.nrw/de/hilfe/webinterface/teilen-link.html>  
+Nachteil: man braucht einen Sciebo-Zugang
 3. Lizenzdatei (MF)
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
