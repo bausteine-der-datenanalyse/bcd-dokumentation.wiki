@@ -37,7 +37,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-![pd Series plot line Fehler](https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/assets/159253291/2e41708e-ddbd-4054-9329-5dc3eba4918d)
+![pd Series plot line Fehler](https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/assets/159253291/38274e5b-89cf-4c99-bd72-04d7e3b8144a)
 
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
