@@ -31,7 +31,7 @@ plt.title(label="Ein sortiertes Balkendiagramm für jeden 4. Wert")
 
 plt.subplot(2, 1, 2)
 data.sort_values(ascending = False)[::4].plot.line()
-plt.title(label="pd.Series.plot.line(): Sortierung funktioniert nicht, [::4] wird ignoriert")
+plt.title(label="pd.Series.plot.line(): Sortierung funktioniert nicht")
 
 plt.tight_layout()
 plt.show()
