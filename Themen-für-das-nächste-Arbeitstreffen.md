@@ -7,6 +7,10 @@
 Nachteil: man braucht einen Sciebo-Zugang
   * MP: Datei packen?!
 3. Lizenzdatei (MF)
+4. pd.Series.plot.bar() vs. pd.Series.plot.line()
+```
+test
+```
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
