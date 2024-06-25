@@ -39,6 +39,8 @@ plt.show()
 
 ![pd Series plot line Fehler](https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/assets/159253291/c21e1a94-5a28-425c-8a3a-f1202915a709)
 
+Die Erklärung / Lösung:
+pd.Series.plot.line() stellt xy-Koordinaten dar. Werden keine x-Koordinaten übergeben, wird der Index benutzt. Der Index wird in sortierter Reihenfolge dar. Dadurch wird sort_values rückgängig gemacht. Man kann das mit reset_index(drop = True) umgehen.
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
