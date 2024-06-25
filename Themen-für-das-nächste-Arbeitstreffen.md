@@ -9,7 +9,32 @@ Nachteil: man braucht einen Sciebo-Zugang
 3. Lizenzdatei (MF)
 4. pd.Series.plot.bar() vs. pd.Series.plot.line()
 ```
-test
+import pandas as pd
+pd.set_option("display.precision", 2) # places after decimal for floats
+import matplotlib.pyplot as plt
+import random as rd
+
+# Testdaten erzeugen.
+n_values = 100
+data = []
+for i in range(n_values):
+  zahl = rd.random()
+  data.append(zahl)
+
+data = pd.Series(data)
+print(data)
+
+# plotten
+plt.subplot(2, 1, 1)
+data.sort_values(ascending = False)[::4].plot.bar()
+plt.title(label="Ein sortiertes Balkendiagramm für jeden 4. Wert")
+
+plt.subplot(2, 1, 2)
+data.sort_values(ascending = False)[::4].plot.line()
+plt.title(label="pd.Series.plot.line(): Sortierung funktioniert nicht, [::4] wird ignoriert")
+
+plt.tight_layout()
+plt.show()
 ```
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
