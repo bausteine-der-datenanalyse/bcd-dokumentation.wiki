@@ -42,6 +42,9 @@ plt.show()
 Die Erklärung / Lösung:
 pd.Series.plot.line() stellt xy-Koordinaten dar. Werden keine x-Koordinaten übergeben, wird der Index benutzt. Der Index wird in sortierter Reihenfolge dar. Dadurch wird sort_values rückgängig gemacht. Man kann das mit reset_index(drop = True) umgehen.
 
+Alternativ geht auch:
+`data.sort_values(ascending = False,ignore_index=True)[::4].plot.line()`
+
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
   - Marc hat den NumPy-Baustein hochgeladen.
