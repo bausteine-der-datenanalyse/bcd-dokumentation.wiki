@@ -2,11 +2,19 @@
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
+  * NumPy Baustein ist gut angekommen.
+  * Marc stellt Fragebogen rein, damit Maik da mal reinschauen kann
+  * Maik kontaktiert Umfragen-Beauftragte
 2. Vorgehensweise bei zu großen Rohdaten für Github?
-  * MP: Option geteilter Sciebo-Ordner <https://hochschulcloud.nrw/de/hilfe/webinterface/teilen-link.html>  
-Nachteil: man braucht einen Sciebo-Zugang
+  * Florian hat große Datensätze (>300 Mb)
+  * MP: Option geteilter Sciebo-Ordner <https://hochschulcloud.nrw/de/hilfe/webinterface/teilen-link.html>
+     * Nachteil: man braucht einen Sciebo-Zugang
+     * Marc schlägt öffentliche Links vor
+  * Alternative Datensatztypen? Es gibt ein R Datenformat. Maik schlägt vor, dass wir direkt auch auf den Ursprung verlinken.
+  * Datensätze nur das nötigste Speichern um Daten klein zu halten.
   * MP: Datei packen?!
 3. Lizenzdatei (MF)
+  * Lizensdatei in jedes Repository packen (siehe NumPy-Baustein). Regel erstellen, das jeder Baustein automatisch mit licence Datei erstellt wird.
 4. pd.Series.plot.bar() vs. pd.Series.plot.line()
 ```
 import pandas as pd
@@ -42,8 +50,9 @@ plt.show()
 Die Erklärung / Lösung:
 pd.Series.plot.line() stellt xy-Koordinaten dar. Werden keine x-Koordinaten übergeben, wird der Index benutzt. Der Index wird in sortierter Reihenfolge dar. Dadurch wird sort_values rückgängig gemacht. Man kann das mit reset_index(drop = True) umgehen.
 
-Alternativ geht auch:
-`data.sort_values(ascending = False,ignore_index=True)[::4].plot.line()`
+(MF) Alternativ geht auch: `data.sort_values(ascending = False,ignore_index=True)[::4].plot.line()`
+
+5. Marc Stellt Profiles vor und zeigt, dass man mehrere Bücher mit unterschiedlichem Inhalt rendern kann.
 
 **Treffen am 12.06.2024 (Protokoll: MP)**
 1. Aktuelles
