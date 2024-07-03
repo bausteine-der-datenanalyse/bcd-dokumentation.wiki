@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 03.07.2024 (Protokoll: MP)**
+1. Aktuelles
+
+
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
   * NumPy Baustein ist gut angekommen.
