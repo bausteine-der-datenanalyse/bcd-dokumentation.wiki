@@ -1,3 +1,10 @@
+**Treffen am 12.07.2024 (Online)** 
+
+**Agenda**
+
+1. 
+
+
 **Treffen am 18.06.2024 (Präsenz)** 
 
 **Agenda**
