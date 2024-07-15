@@ -1,4 +1,12 @@
-**Treffen am 12.07.2024 (Online)** 
+**Treffen am TBD (Online)** 
+
+**Agenda**
+
+1. 
+
+
+**Treffen am 24.09.2024, 10 Uhr (Präsenz)**  
+HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wuppertal
 
 **Agenda**
 
