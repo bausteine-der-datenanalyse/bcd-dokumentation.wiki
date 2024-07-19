@@ -2,6 +2,9 @@
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
+2. Lokalisierung von Querverweisen: Lösung oder Quarto issue
+
+  - nte-title, nte-prefix usw.
 
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
