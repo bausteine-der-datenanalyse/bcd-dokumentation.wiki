@@ -2,10 +2,20 @@
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
-2. Lokalisierung von Querverweisen: Lösung oder Quarto issue
+2. Lokalisierung von Querverweisen: Lösung oder Quarto issue  
+(war bereits Thema am 15.05.2024, Quarto issue ist offen unter https://github.com/quarto-dev/quarto-cli/issues/8281)
 
-  - nte-title, nte-prefix usw.
+  - nte-title, nte-prefix usw. gehen für html, nicht für PDF
 
+`
+lang: de
+language:
+  de:
+    crossref-nte-title: "Hinweis123"
+    crossref-nte-prefix: "Hinweis123"
+    crossref-wrn-title: "Warnung123"
+    crossref-wrn-prefix: "Warnung123"
+`
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
