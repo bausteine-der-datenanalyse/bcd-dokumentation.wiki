@@ -22,6 +22,9 @@ language:
 
 ```
 
+3. Direktlinks auf die Baustein-HTML in der README wie in <https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen>
+
+
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
   * NumPy Baustein ist gut angekommen.
