@@ -11,10 +11,12 @@
 lang: de
 language:
   de:
-    crossref-nte-title: "Hinweis123"
-    crossref-nte-prefix: "Hinweis123"
-    crossref-wrn-title: "Warnung123"
-    crossref-wrn-prefix: "Warnung123"
+    crossref-nte-title: "Beispiel"
+    crossref-nte-prefix: "Beispiel"
+    crossref-wrn-title: "Hinweis"
+    crossref-wrn-prefix: "Hinweis"
+    crossref-imp-title: "Definition"
+    crossref-imp-prefix: "Definition"
 ```
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
