@@ -1,4 +1,7 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
+**Treffen am 31.07.2024 (Protokoll: FB)**
+1. Aktuelles
+
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
@@ -38,6 +41,7 @@ language:
 4. Direktlinks auf die Baustein-HTML in der README wie in <https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen>
 
   - im Repo: settings -- Pages (linke Leiste) -- Link unter "Your site is live at" kopieren und Dateiname der HTML anfügen
+
 
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
