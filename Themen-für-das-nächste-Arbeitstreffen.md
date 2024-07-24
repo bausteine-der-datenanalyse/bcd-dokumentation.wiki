@@ -11,12 +11,15 @@
 lang: de
 language:
   de:
+    crossref-imp-title: "Definition"
+    crossref-imp-prefix: "Definition"
+    crossref-lst-title: "Code-Block"
+    crossref-lst-prefix: "Code-Block"
     crossref-nte-title: "Beispiel"
     crossref-nte-prefix: "Beispiel"
     crossref-wrn-title: "Hinweis"
     crossref-wrn-prefix: "Hinweis"
-    crossref-imp-title: "Definition"
-    crossref-imp-prefix: "Definition"
+
 ```
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
