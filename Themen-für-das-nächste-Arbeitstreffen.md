@@ -31,6 +31,8 @@ language:
     crossref-lst-prefix: "Code-Block"
     crossref-nte-title: "Beispiel"
     crossref-nte-prefix: "Beispiel"
+    crossref-tip-title: "Tipp"
+    crossref-tip-prefix: "Tipp"
     crossref-wrn-title: "Hinweis"
     crossref-wrn-prefix: "Hinweis"
 
