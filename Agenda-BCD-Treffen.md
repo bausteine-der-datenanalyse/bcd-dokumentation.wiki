@@ -10,7 +10,7 @@ HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wupperta
 
 **Agenda**
 
-1. 
+1. Verzeichnisstruktur für englische Bausteine - eigenes Repo?
 
 
 
