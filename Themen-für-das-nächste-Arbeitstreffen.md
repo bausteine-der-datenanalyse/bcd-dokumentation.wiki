@@ -5,7 +5,7 @@
 2. Lokalisierung von Querverweisen: Lösung oder Quarto issue  
 (war bereits Thema am 15.05.2024, Quarto issue ist offen unter https://github.com/quarto-dev/quarto-cli/issues/8281)
 
-  - nte-title, nte-prefix usw. gehen für HTML, nicht für PDF (in der Div muss eine ID vergeben werden: {#imp-ID .callout-important})
+  - nte-title, nte-prefix usw. gehen für HTML, nicht für PDF (in der Div muss eine ID vergeben werden: {#imp-ID .callout-important}
 
 ```
 lang: de
