@@ -42,7 +42,7 @@ language:
 
 4. Direktlinks auf die Baustein-HTML in der README wie in <https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen>
 
-  - im Repo: settings -- Pages (linke Leiste) -- Link unter "Your site is live at" kopieren und Dateiname der HTML anfügen
+  - im Repo: settings - Pages (linke Leiste) - Link unter "Your site is live at" kopieren und Dateiname der HTML anfügen
 
 
 
