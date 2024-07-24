@@ -2,7 +2,14 @@
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
-2. Lokalisierung von Querverweisen: Lösung oder Quarto issue  
+  - 3 Bausteine vorläufig fertig
+
+  - nächster Baustein MP: Einlesen strukturierter Datensätze -- Idee: in Python und R schreiben: Problem: Grafiken werden doppelt erzeugt
+
+
+2. Verzeichnisstruktur für englische Bausteine - eigenes Repo?
+
+3. Lokalisierung von Querverweisen: Lösung oder Quarto issue  
 (war bereits Thema am 15.05.2024, Quarto issue ist offen unter https://github.com/quarto-dev/quarto-cli/issues/8281)
 
   - nte-title, nte-prefix usw. gehen für HTML, nicht für PDF (in der Div muss eine ID vergeben werden: {#imp-ID .callout-important}
