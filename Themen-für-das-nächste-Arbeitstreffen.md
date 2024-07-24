@@ -7,7 +7,7 @@
 
   - nte-title, nte-prefix usw. gehen für html, nicht für PDF
 
-`
+```
 lang: de
 language:
   de:
@@ -15,7 +15,7 @@ language:
     crossref-nte-prefix: "Hinweis123"
     crossref-wrn-title: "Warnung123"
     crossref-wrn-prefix: "Warnung123"
-`
+```
 
 **Treffen am 26.06.2024 (Protokoll: MF)**
 1. Aktuelles
