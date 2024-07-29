@@ -12,6 +12,17 @@ HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wupperta
 
 1. Verzeichnisstruktur für englische Bausteine - eigenes Repo?
 
+2. SVG
+
+![Darstellung SVG von Marc](https://github.com/user-attachments/assets/3eb633a1-3f3b-4752-96db-41ed087f35ec)
+
+![Bearbeitung für korrekte Darstellung](https://github.com/user-attachments/assets/ff402363-9f7f-4307-a700-3148d287b252)
+
+![Die Darstellung ist nicht stabil](https://github.com/user-attachments/assets/753d04e4-54d2-4032-b439-a50771bee3b4)
+
+
+
+
 
 
 **Treffen am 18.06.2024 (Präsenz)** 
