@@ -1,5 +1,5 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
-**Treffen am 31.07.2024 (Protokoll: FB)**
+**Treffen am 28.08.2024 (Protokoll: FB)**
 1. Aktuelles
 
 
