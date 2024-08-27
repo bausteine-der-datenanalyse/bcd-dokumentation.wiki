@@ -23,7 +23,13 @@ Bearbeitung der Datei für eine korrekte Darstellung
 Die Darstellung ist nicht stabil  
 ![Die Darstellung ist nicht stabil](https://github.com/user-attachments/assets/753d04e4-54d2-4032-b439-a50771bee3b4)
 
+3. Teaser Video, ToDos:
 
+  - Wer soll im Teaser Video sprechen? (Bei anderem Orca nur 3 Personen)
+  - Gruppenfoto, auch als Grundlage für Video
+  - Animation aus Rohdaten Graphiken bauen
+  - Welche Aussagen sollen im Teaser Video vorkommen? 
+  - Bebilderung aus den Anwendungen (Brand, Verkehr, UM (Wetter))
 
 
 
