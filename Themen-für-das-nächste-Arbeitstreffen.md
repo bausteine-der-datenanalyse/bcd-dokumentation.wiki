@@ -1,7 +1,10 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
-**Treffen am 28.08.2024 (Protokoll: FB)**
+**Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
 
+2. Zitiervorschlag in den Bausteinen. Eindeutige Zuordenbarkeit der Autorschaft (GWP).
+
+  - Beispiel a-Energiedatenanalyse: https://bausteine-der-datenanalyse.github.io/a-energiedatenanalyse/energiedatenanalyse.html
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
