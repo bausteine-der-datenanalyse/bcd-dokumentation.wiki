@@ -4,20 +4,20 @@
 
 2. Zitiervorschlag in den Bausteinen. Eindeutige Zuordenbarkeit der Autorschaft (GWP).
 
-  - Beispiel a-Energiedatenanalyse: https://bausteine-der-datenanalyse.github.io/a-energiedatenanalyse/energiedatenanalyse.html
+    - Beispiel a-Energiedatenanalyse: https://bausteine-der-datenanalyse.github.io/a-energiedatenanalyse/energiedatenanalyse.html
 
 3. w-Pandas: Wer (MP?) und Was?
 
-  - Struktur pd.DataFrame und pd.Series
-  - Umgang mit Dictionaries
-  - Zeitreihen in Pandas (datetime Funktionen)
-  - Pandas plot Funktion (Unterschiede zu matplotlib)
-  - Pandas random Funktion (Unterschiede zu random.random) [keine Ahnung?!]
+    - Struktur pd.DataFrame und pd.Series
+    - Umgang mit Dictionaries
+    - Zeitreihen in Pandas (datetime Funktionen)
+    - Pandas plot Funktion (Unterschiede zu matplotlib)
+    - Pandas random Funktion (Unterschiede zu random.random) [keine Ahnung?!]
 
 4. Zusätze für w-NumPy
 
-  - Übung mit mehrdimensionalen Datensätzen?
-  - Multiplikation von Matrizen
+    - Übung mit mehrdimensionalen Datensätzen?
+    - Multiplikation von Matrizen
 
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
