@@ -10,9 +10,9 @@ HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wupperta
 
 **Agenda**
 
-1. Verzeichnisstruktur für englische Bausteine - eigenes Repo?
+1. Verzeichnisstruktur für englische Bausteine - eigenes Repo? (MP, MF)
 
-2. Darstellungsprobleme mit SVG
+2. Darstellungsprobleme mit SVG (MP, MF)
 
 Darstellung des von Marc erstellten SVG  
 ![Darstellung SVG von Marc](https://github.com/user-attachments/assets/3eb633a1-3f3b-4752-96db-41ed087f35ec)
@@ -23,7 +23,7 @@ Bearbeitung der Datei für eine korrekte Darstellung
 Die Darstellung ist nicht stabil  
 ![Die Darstellung ist nicht stabil](https://github.com/user-attachments/assets/753d04e4-54d2-4032-b439-a50771bee3b4)
 
-3. Teaser Video, ToDos:
+3. Teaser Video, ToDos (SA, MP):
 
     - Wer soll im Teaser Video sprechen? (Bei anderem Orca nur 3 Personen)
     - Gruppenfoto, auch als Grundlage für Video
@@ -31,9 +31,9 @@ Die Darstellung ist nicht stabil
     - Welche Aussagen sollen im Teaser Video vorkommen? 
     - Bebilderung aus den Anwendungen (Brand, Verkehr, UM (Wetter))
 
-4. Vorstellung Fragebogen (MP
+4. Vorstellung Fragebogen (MP)
 
-5. Projektstatus
+5. Projektstatus (MP)
 
     - Status Bearbeitung Bausteine
     - Finalisierung: Quizelemente, Lektorat
