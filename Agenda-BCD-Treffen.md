@@ -25,13 +25,22 @@ Die Darstellung ist nicht stabil
 
 3. Teaser Video, ToDos:
 
-  - Wer soll im Teaser Video sprechen? (Bei anderem Orca nur 3 Personen)
-  - Gruppenfoto, auch als Grundlage für Video
-  - Animation aus Rohdaten Graphiken bauen
-  - Welche Aussagen sollen im Teaser Video vorkommen? 
-  - Bebilderung aus den Anwendungen (Brand, Verkehr, UM (Wetter))
+    - Wer soll im Teaser Video sprechen? (Bei anderem Orca nur 3 Personen)
+    - Gruppenfoto, auch als Grundlage für Video
+    - Animation aus Rohdaten Graphiken bauen
+    - Welche Aussagen sollen im Teaser Video vorkommen? 
+    - Bebilderung aus den Anwendungen (Brand, Verkehr, UM (Wetter))
 
+4. Vorstellung Fragebogen (MP
 
+5. Projektstatus
+
+    - Status Bearbeitung Bausteine
+    - Finalisierung: Quizelemente, Lektorat
+    - Fahrplan für Übersetzung in R / Python & Englisch (AP Internationalisierung, BUW)
+    - Fahrplan für Evaluation (AP Begleitende Evaluation, HSBO)
+    - Fahrplan für Konferenzen (AP Abschluss, FHD)
+    - Kapzität für zusätzliche Bausteine (KI)?
 
 
 **Treffen am 18.06.2024 (Präsenz)** 
