@@ -40,7 +40,6 @@ Die Darstellung ist nicht stabil
     - Fahrplan für Übersetzung in R / Python & Englisch (AP Internationalisierung, BUW)
     - Fahrplan für Evaluation (AP Begleitende Evaluation, HSBO)
     - Fahrplan für Konferenzen (AP Abschluss, FHD)
-    - Kapzität für zusätzliche Bausteine (KI)?
 
 
 **Treffen am 18.06.2024 (Präsenz)** 
