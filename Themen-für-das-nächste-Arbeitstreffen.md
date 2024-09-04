@@ -5,6 +5,7 @@
 2. Zitiervorschlag in den Bausteinen. Eindeutige Zuordenbarkeit der Autorschaft (GWP).
 
     - Beispiel a-Energiedatenanalyse: https://bausteine-der-datenanalyse.github.io/a-energiedatenanalyse/energiedatenanalyse.html
+  * MP schlägt vor Hinweis für Zuordenbarkeit zu erstellen, wer genauer Autor des Bausteins ist. FB und MF finden den Beispielvorschlag akzeptabel.
 
 3. w-Pandas: Wer (MP?) und Was?
 
@@ -13,12 +14,19 @@
     - Zeitreihen in Pandas (datetime Funktionen)
     - Pandas plot Funktion (Unterschiede zu matplotlib)
     - Pandas random Funktion (Unterschiede zu random.random) [keine Ahnung?!]
+  * Wer (MP!) und seltene Zusätze von MF und FB
 
 4. Zusätze für w-NumPy
 
     - Übung mit mehrdimensionalen Datensätzen?
     - Multiplikation von Matrizen
 
+  * Vorschau BCD-Treffen
+	3 Videos:	Teaservideos (in 2 Versionen: 90 Sekunden und 5 Minuten) 
+			Das Wichtigste
+			Lehrstuhlvideos
+	Nur Methodenbausteine zweisprachig
+	Drehtage für Videos?
 
 **Treffen am 24.07.2024 (Protokoll: MP)**
 1. Aktuelles
