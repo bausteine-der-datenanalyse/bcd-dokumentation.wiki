@@ -1,4 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
+
+**Treffen am 25.09.2024 (Protrokoll: MF)**
+1. Aktuelles
+
+
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
 
