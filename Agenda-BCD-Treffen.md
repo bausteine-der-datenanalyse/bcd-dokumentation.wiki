@@ -42,6 +42,8 @@ Die Darstellung ist nicht stabil
     - Fahrplan für Evaluation (AP Begleitende Evaluation, HSBO)
     - Fahrplan für Konferenzen (AP Abschluss, FHD)
 
+6. Wenn die Zeit reicht: Erste Testergebnisse Barrierefreiheit (MP)
+
 
 **Treffen am 18.06.2024 (Präsenz)** 
 
