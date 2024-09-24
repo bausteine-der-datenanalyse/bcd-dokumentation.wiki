@@ -37,6 +37,7 @@ Die Darstellung ist nicht stabil
 
     - Status Bearbeitung Bausteine
     - Finalisierung: Quizelemente, Lektorat
+    - Gestaltung der Vorlesung --> Mehr Übungen?
     - Fahrplan für Übersetzung in R / Python & Englisch (AP Internationalisierung, BUW)
       - Übersetzung Python / R: nur Methodenbausteine
     - Fahrplan für Evaluation (AP Begleitende Evaluation, HSBO)
