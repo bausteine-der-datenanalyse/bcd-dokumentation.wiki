@@ -2,7 +2,9 @@
 
 **Treffen am 02.10.2024 (Protrokoll: MF)**
 1. Aktuelles
+2. Barrierefreiheit
 
+  - fig-alt fehlt für das Lizenzsymbol `{fig-alt="Symbol des Lizenzhinweises Creative Commons BY"}`
 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
