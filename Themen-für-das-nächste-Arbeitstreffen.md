@@ -4,7 +4,7 @@
 1. Aktuelles
 2. Barrierefreiheit
 
-  - fig-alt fehlt für das Lizenzsymbol `{fig-alt="Symbol des Lizenzhinweises Creative Commons BY"}`
+  - fig-alt fehlt für das Lizenzsymbol: `![](skript/00-bilder/CC-BY.svg){fig-alt="Symbol des Lizenzhinweises Creative Commons BY"}`
 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
