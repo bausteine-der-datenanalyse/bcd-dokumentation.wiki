@@ -8,6 +8,8 @@
 3. BCD Logo im Styleguide: Wo, wie groß?
 ![LogoBCD](https://github.com/user-attachments/assets/fc1e3d5b-f1dc-40c5-93df-306c5e5fcee8)
 
+3. Verschwindende Bilder auf GitHub (w-Pseudocode, Grafik unter 3. Was ist Pseudocode?)
+
 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
