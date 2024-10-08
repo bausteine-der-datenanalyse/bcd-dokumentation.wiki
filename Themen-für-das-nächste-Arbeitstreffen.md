@@ -10,6 +10,8 @@
 
 3. Verschwindende Bilder auf GitHub (w-Pseudocode, Grafik unter 3. Was ist Pseudocode?)
 
+4. Konfigurationsdatei oder Frageliste der Evaluation aus Dortmund zur Verwendung der Evaluation in Bochum.
+
 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
