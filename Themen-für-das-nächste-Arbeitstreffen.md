@@ -12,6 +12,8 @@
 
 4. Konfigurationsdatei oder Frageliste der Evaluation aus Dortmund zur Verwendung der Evaluation in Bochum.
 
+5. Hollywood goes Dortmund: Erster Videodreh am 30.10.
+
 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
