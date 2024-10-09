@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 13.11.2024 (Protokoll: MP)
+**Treffen am 13.11.2024 (Protokoll: MP)**
 1. Aktuelles
 
 
