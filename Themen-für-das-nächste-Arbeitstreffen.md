@@ -9,9 +9,10 @@
 2. Barrierefreiheit
 
   - fig-alt fehlt für das Lizenzsymbol: `![](skript/00-bilder/CC-BY.svg){fig-alt="Symbol des Lizenzhinweises Creative Commons BY"}`
+
 3. BCD Logo im Styleguide: Wo, wie groß?
 ![LogoBCD](https://github.com/user-attachments/assets/fc1e3d5b-f1dc-40c5-93df-306c5e5fcee8)
-
+  - Marc probiert mal ein bischen rum
 4. Konfigurationsdatei oder Frageliste der Evaluation aus Dortmund zur Verwendung der Evaluation in Bochum.
 
   - finaler Fragebogen sollte heute Nachmittag online sein (sollten wir noch einmal sichten)
@@ -22,7 +23,9 @@
 
 6. Verschwindende Bilder auf GitHub (w-Pseudocode, Grafik unter 3. Was ist Pseudocode?)
 
-
+  - Ersatzrepository für Pseudocode-HTML
+  - Marc richtet sich an Github und fragt mal nach 
+ 
 **Treffen am 04.09.2024 (Protokoll: FB)**
 1. Aktuelles
 
