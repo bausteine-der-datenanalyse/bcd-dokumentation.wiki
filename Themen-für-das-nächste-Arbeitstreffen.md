@@ -10,6 +10,10 @@
 
 4. Konfigurationsdatei oder Frageliste der Evaluation aus Dortmund zur Verwendung der Evaluation in Bochum.
 
+  - finaler Fragebogen sollte heute Nachmittag online sein (sollten wir noch einmal sichten)
+
+  - Fragebogen geht an MP und kann an HSBO/BUWU weitergeleitet werden - Umfrage in Eigenregie oder über System der FHDO möglich
+
 5. Hollywood goes Dortmund: Erster Videodreh am 30.10.
 
 6. Verschwindende Bilder auf GitHub (w-Pseudocode, Grafik unter 3. Was ist Pseudocode?)
