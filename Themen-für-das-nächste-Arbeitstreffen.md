@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 13.11.2024 (Protokoll: MP)
+1. Aktuelles
+
+
 **Treffen am 09.10.2024 (Protrokoll: MF)**
 1. Aktuelles
 2. Barrierefreiheit
