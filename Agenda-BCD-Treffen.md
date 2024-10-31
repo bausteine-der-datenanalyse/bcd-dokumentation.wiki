@@ -3,6 +3,8 @@
 
 **Anschließend Weihnachtsmarkt**
 
+&nbsp;
+
 **Treffen am 14. November 11 Uhr (Online)** 
 <https://uni-wuppertal.zoom.us/j/66391005915?pwd=NXJEZlAwOU03YTU2YytScWVZWXNUUT09>
 
