@@ -1,4 +1,10 @@
-**Treffen am TBD (Online)** 
+**Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
+1. Präsentation Bausteinvideos FH Dortmund (Rohschnitt)
+
+**Anschließend Weihnachtsmarkt**
+
+**Treffen am 14. November 11 Uhr (Online)** 
+<https://uni-wuppertal.zoom.us/j/66391005915?pwd=NXJEZlAwOU03YTU2YytScWVZWXNUUT09>
 
 **Agenda**
 
