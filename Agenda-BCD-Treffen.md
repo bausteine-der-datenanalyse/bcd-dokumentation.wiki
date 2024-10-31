@@ -12,6 +12,7 @@
 
 1. 
 
+&nbsp;
 
 **Treffen am 24.09.2024, 10 Uhr (Präsenz)**  
 HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wuppertal
@@ -56,6 +57,8 @@ Die Darstellung ist nicht stabil
 7. Wenn die Zeit reicht: Erste Testergebnisse Barrierefreiheit (MP)
 
 
+&nbsp;
+
 **Treffen am 18.06.2024 (Präsenz)** 
 
 **Agenda**
@@ -72,6 +75,7 @@ Die Darstellung ist nicht stabil
 
 3. Nächster Termin
 
+&nbsp;
 
 **Treffen am 17.05.2024 (Online)** 
 
