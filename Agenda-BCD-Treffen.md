@@ -10,7 +10,6 @@
 
 **Agenda**
 
-1. Vorstellung Logo im Baustein (MF)
 
 &nbsp;
 
