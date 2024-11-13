@@ -5,14 +5,6 @@
 
 &nbsp;
 
-**Treffen am 14. November 11 Uhr (Online)** 
-<https://uni-wuppertal.zoom.us/j/66391005915?pwd=NXJEZlAwOU03YTU2YytScWVZWXNUUT09>
-
-**Agenda**
-
-
-&nbsp;
-
 **Treffen am 24.09.2024, 10 Uhr (Präsenz)**  
 HC.01.06, Bergische Universität Wuppertal, Pauluskirchstraße 7, 42285 Wuppertal
 
