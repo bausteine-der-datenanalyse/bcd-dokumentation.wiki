@@ -1,6 +1,8 @@
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
 1. Präsentation Bausteinvideos FH Dortmund (Rohschnitt)
 
+2. Termin nächstes Treffen (Präsenz in Dortmund wg. Videomaterial für das Projektvideo, Terminabstimmung mit VB vom Videolabor)
+
 **Anschließend Weihnachtsmarkt**
 
 &nbsp;
