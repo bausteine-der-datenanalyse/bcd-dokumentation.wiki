@@ -3,6 +3,10 @@
 
 2. Termin nächstes Treffen (Präsenz in Dortmund wg. Videomaterial für das Projektvideo, Terminabstimmung mit VB vom Videolabor)
 
+3. Logo im Baustein (MF) + leichte Anpassung am Logo
+
+4. Model eines Gesamtbausteins (MF)
+
 **Anschließend Weihnachtsmarkt**
 
 &nbsp;
