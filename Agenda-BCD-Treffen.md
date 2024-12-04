@@ -7,6 +7,8 @@
 
 4. Model eines Gesamtbausteins (MF)
 
+5. Gruppenfoto für das Projekt
+
 **Anschließend Weihnachtsmarkt**
 
 &nbsp;
