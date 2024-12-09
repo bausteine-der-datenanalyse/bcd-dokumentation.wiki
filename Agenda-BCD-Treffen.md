@@ -8,7 +8,7 @@
 
 1. Model eines Gesamtbausteins (MF)
 
-1. Bausteine Statistik und R (Bochum)
+1. Modul Mathematik B mit Bausteinen Statistik und R (Bochum)
 
 1. Gruppenfoto für das Projekt
 
