@@ -4,6 +4,8 @@
 
 1. Termin nächstes Treffen (Präsenz in Dortmund wg. Videomaterial für das Projektvideo, Terminabstimmung mit VB vom Videolabor)
 
+  - Vorschlag 20. + 21. 03. 2025 9 - 12 Uhr
+
 1. Logo im Baustein (MF) + leichte Anpassung am Logo
 
 1. Model eines Gesamtbausteins (MF)
