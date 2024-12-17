@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 17.12.2024 (Protokoll: FB)**
+1. Aktuelles
+2. Nachlese Projekttreffen
+
 **Treffen am 13.11.2024 (Protokoll: MP)**
 1. Aktuelles
 
