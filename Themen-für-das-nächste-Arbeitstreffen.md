@@ -31,7 +31,8 @@ include-in-header:
 </style>
 ```
 
-    - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
+  - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
+
 ```
 subtitle: |-
   Leitfaden zur Erstellung von Bausteinen  
