@@ -44,6 +44,32 @@ subtitle: |
 
 ```
 
+  - die Logo Einstellungen müssen unter format: html: eingetragen werden, sonst stürzt (bei mir das Erstellen der PDF ab)
+  - wie man das Logo in die PDF kriegt, habe ich nicht getestet
+
+```
+## Formatoption / formating options
+format:
+  html:
+    ## Logo
+    ### Logo in Quarto Books
+    favicon: "skript/00-bilder/favicon_bcd_new.svg"
+    
+    ### Logo in HTML
+    include-in-header:
+      text: |
+        <link rel="shortcut icon" href="skript/00-bilder/favicon_bcd_new.svg" />
+        <link rel="icon" type="image/x-icon" href="logo.ico">
+    
+    default-image-extension: svg
+    code-copy: true # hover is default
+  pdf:
+    cite-method: biblatex
+    biblio-title: Quellen
+    default-image-extension: pdf # Vektorgrafiken werden als PDF eingebunden / vector grafics are embedded as PDF
+
+```
+
 3. Styleguide
 
   - language: de oder language: de-DE (w-NumPy)? (MF?!)
