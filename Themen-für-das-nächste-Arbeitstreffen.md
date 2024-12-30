@@ -4,7 +4,7 @@
 1. Aktuelles
 2. BCD Logo
 
-  - Gibt es das Neue auch mit Schriftzug?
+  - Gibt es das Neue auch mit Schriftzug (für die Videos)?
   - Tablogo: im YAML-Header funktioniert favicon nur für Quarto Books (und Websites), in HTML geht es so:
 ```
 ## Logo
