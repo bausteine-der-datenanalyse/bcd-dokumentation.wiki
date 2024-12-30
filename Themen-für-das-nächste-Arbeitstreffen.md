@@ -78,7 +78,8 @@ format:
   To Do:
 
   - Ergänzen: bausteinübergreifende Quellenverwaltung. Marc: Wenn man ein Quarto Projekt anlegt, kann man global den Pfad setzen.
-  - #### Verwendungsvorschlag Callout Blocks in den Bausteinen {#sec-Verwendungsvorschlag}  
+  - Im Styleguide steht noch eine Passage:  
+#### Verwendungsvorschlag Callout Blocks in den Bausteinen {#sec-Verwendungsvorschlag}  
     - ergänzen der Bochumer-Elemente (?!)
 
 
