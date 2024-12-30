@@ -21,6 +21,9 @@ include-in-header:
   - Logo über dem toc kriege ich nicht hin (MF hat es über der sidebar). Optionen:
   - https://stackoverflow.com/questions/78875661/how-can-i-add-an-image-to-the-top-of-the-toc-in-a-quarto-html-document
 ```
+---
+YAML-Header
+---
 <style>
 #TOC {
   background: url("skript/00-bilder/logo_bcd_new.png");
