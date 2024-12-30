@@ -2,7 +2,18 @@
 
 **Treffen am 08.01.2025 (Protokoll: MF)**
 1. Aktuelles
-2. BCD Logo: Gibt es das Neue auch mit Schriftzug?
+2. BCD Logo
+
+  - Gibt es das Neue auch mit Schriftzug?
+  - favicon funktioniert nur für Quarto Books (und Website)
+    - in HTML geht es im YAML-Header so:
+```
+## Logo in HTML
+include-in-header:
+  text: |
+    <link rel="shortcut icon" href="skript/00-bilder/favicon_bcd_new.svg" />
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+```
 3. Styleguide
 
   - language: de oder language: de-DE (w-NumPy)? (MF?!)
