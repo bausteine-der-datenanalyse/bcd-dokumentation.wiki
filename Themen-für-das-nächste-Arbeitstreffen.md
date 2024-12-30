@@ -1,5 +1,18 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 08.01.2025 (Protokoll: MF)**
+1. Aktuelles
+2. BCD Logo: Gibt es das Neue auch mit Schriftzug?
+3. Styleguide
+
+  - language: de oder language: de-DE (w-NumPy)? (MF?!)
+  - Lizenzhinweis aktualisiert: "Ausgenommen von der Lizenz sind alle Logos *Dritter* und anders gekennzeichneten Inhalte."
+
+  To Do:
+
+  - Ergänzen: bausteinübergreifende Quellenverwaltung. Marc: Wenn man ein Quarto Projekt anlegt, kann man global den Pfad setzen.
+
+
 **Treffen am 17.12.2024 (Protokoll: FB)**
 1. Aktuelles
 2. Nachlese Projekttreffen
