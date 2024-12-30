@@ -20,7 +20,6 @@ include-in-header:
 
   - Logo über dem toc kriege ich nicht hin (MF hat es über der sidebar). Optionen:
     - https://stackoverflow.com/questions/78875661/how-can-i-add-an-image-to-the-top-of-the-toc-in-a-quarto-html-document
-
 ```
 <style>
 #TOC {
@@ -31,8 +30,8 @@ include-in-header:
 }
 </style>
 ```
-    - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
 
+    - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
 ```
 subtitle: |-
   Leitfaden zur Erstellung von Bausteinen  
