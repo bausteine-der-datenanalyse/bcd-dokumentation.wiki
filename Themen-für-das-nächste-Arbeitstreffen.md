@@ -44,7 +44,7 @@ subtitle: |
 
 ```
 
-  - die Logo Einstellungen müssen unter format: html: eingetragen werden, sonst stürzt (bei mir das Erstellen der PDF ab)
+  - die Logo Einstellungen müssen unter format: html: eingetragen werden (sonst stürzt bei mir das Erstellen der PDF ab)
   - wie man das Logo in die PDF kriegt, habe ich nicht getestet
 
 ```
