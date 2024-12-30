@@ -5,14 +5,41 @@
 2. BCD Logo
 
   - Gibt es das Neue auch mit Schriftzug?
-  - favicon funktioniert nur für Quarto Books (und Website)
-    - in HTML geht es im YAML-Header so:
+  - Tablogo: im YAML-Header funktioniert favicon nur für Quarto Books (und Websites), in HTML geht es so:
 ```
-## Logo in HTML
+## Logo
+### Logo in Quarto Books
+favicon: "skript/00-bilder/favicon_bcd_new.svg"
+
+### Logo in HTML
 include-in-header:
   text: |
     <link rel="shortcut icon" href="skript/00-bilder/favicon_bcd_new.svg" />
     <link rel="icon" type="image/x-icon" href="logo.ico">
+```
+
+  - Logo über dem toc kriege ich nicht hin (MF hat es über der sidebar). Optionen:
+    - https://stackoverflow.com/questions/78875661/how-can-i-add-an-image-to-the-top-of-the-toc-in-a-quarto-html-document
+
+```
+<style>
+#TOC {
+  background: url("skript/00-bilder/logo_bcd_new.png");
+  background-size: 50%;
+  padding-top: 80px !important;
+  background-repeat: no-repeat;
+}
+</style>
+```
+
+    - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
+
+```
+subtitle: |-
+  Leitfaden zur Erstellung von Bausteinen  
+
+  ![](skript/00-bilder/logo_bcd_new.png)
+
 ```
 3. Styleguide
 
