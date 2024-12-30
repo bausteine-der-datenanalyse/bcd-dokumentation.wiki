@@ -31,7 +31,6 @@ include-in-header:
 }
 </style>
 ```
-
     - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
 
 ```
@@ -41,6 +40,7 @@ subtitle: |-
   ![](skript/00-bilder/logo_bcd_new.png)
 
 ```
+
 3. Styleguide
 
   - language: de oder language: de-DE (w-NumPy)? (MF?!)
