@@ -17,30 +17,14 @@ include-in-header:
     <link rel="icon" type="image/x-icon" href="logo.ico">
 ```
 
-  - Logo über dem toc kriege ich nicht hin (MF hat es über der sidebar). Optionen:
-  - https://stackoverflow.com/questions/78875661/how-can-i-add-an-image-to-the-top-of-the-toc-in-a-quarto-html-document
+  - Logo über dem toc (MF hat es im w-NumPy über der sidebar). Optionen:
 ```
----
-YAML-Header
----
-<style>
-#TOC {
-  background: url("skript/00-bilder/logo_bcd_new.svg");
-  background-size: 50%;
-  padding-top: 80px !important;
-  background-repeat: no-repeat;
-}
-</style>
-```
-
-  - https://stackoverflow.com/questions/74180779/r-quarto-html-document-how-to-insert-logo-image-at-the-left-of-the-title-su
-
-```
-subtitle: |
+## Inhaltsverzeichnis / table of contents
+toc: true
+toc-title:  |
   Leitfaden zur Erstellung von Bausteinen  
 
   ![](skript/00-bilder/logo_bcd_new.svg)
-
 ```
 
   - die Logo Einstellungen müssen unter format: html: eingetragen werden (sonst stürzt bei mir das Erstellen der PDF ab)
@@ -50,7 +34,7 @@ subtitle: |
 ## Formatoption / formating options
 format:
   html:
-    ## Logo
+    ## Logo im Browsertab
     ### Logo in Quarto Books
     favicon: "skript/00-bilder/favicon_bcd_new.svg"
     
