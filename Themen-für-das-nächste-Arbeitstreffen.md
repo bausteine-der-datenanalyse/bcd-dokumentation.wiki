@@ -25,7 +25,7 @@ YAML-Header
 ---
 <style>
 #TOC {
-  background: url("skript/00-bilder/logo_bcd_new.png");
+  background: url("skript/00-bilder/logo_bcd_new.svg");
   background-size: 50%;
   padding-top: 80px !important;
   background-repeat: no-repeat;
@@ -39,7 +39,7 @@ YAML-Header
 subtitle: |
   Leitfaden zur Erstellung von Bausteinen  
 
-  ![](skript/00-bilder/logo_bcd_new.png)
+  ![](skript/00-bilder/logo_bcd_new.svg)
 
 ```
 
