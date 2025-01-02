@@ -1,3 +1,7 @@
+**Treffen am TBD März 2025 (FH Dortmund)** 
+1. Projektstatus
+2. Videoaufnahmen für das Teaser-/Projektvideo
+
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
 
 1. Präsentation Bausteinvideos FH Dortmund (Rohschnitt)
