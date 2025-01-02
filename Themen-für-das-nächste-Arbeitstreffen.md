@@ -81,7 +81,7 @@ format:
   - Im Styleguide steht noch eine Passage: #### Verwendungsvorschlag Callout Blocks in den Bausteinen {#sec-Verwendungsvorschlag}  
     - ergänzen der Bochumer-Elemente (?!)
 
-
+4. w-Python
 
 **Treffen am 17.12.2024 (Protokoll: FB)**
 1. Aktuelles
