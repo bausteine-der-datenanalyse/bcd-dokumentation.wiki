@@ -6,7 +6,7 @@
 
   - Tablogo: im YAML-Header funktioniert favicon nur für Quarto Books (und Websites), in HTML geht es so:
 ```
-## Logo
+## Logo im Browsertab
 ### Logo in Quarto Books
 favicon: "skript/00-bilder/favicon_bcd_new.svg"
 
