@@ -52,20 +52,27 @@ format:
     default-image-extension: pdf # Vektorgrafiken werden als PDF eingebunden / vector grafics are embedded as PDF
 
 ```
+ - MF: schickt neues Logo per Mail
+ - Logo in der der PDF Datei nicht so schön  
 
 3. Styleguide
 
   - language: de oder language: de-DE (w-NumPy)? (MF?!)
+  * Einstellung ist egal, MF ändert zu de
   - Lizenzhinweis aktualisiert: "Ausgenommen von der Lizenz sind alle Logos *Dritter* und anders gekennzeichneten Inhalte."
 
   To Do:
 
   - Ergänzen: bausteinübergreifende Quellenverwaltung. Marc: Wenn man ein Quarto Projekt anlegt, kann man global den Pfad setzen.
+  -> MF schreibt script
   - Ergänzen: Anleitung Quarto Book ?!
+  -> Verweis auf Quarto Web Anleitung
   - Im Styleguide steht noch eine Passage: #### Verwendungsvorschlag Callout Blocks in den Bausteinen {#sec-Verwendungsvorschlag}  
     - ergänzen der Bochumer-Elemente (?!)
+  -> Verschieben auf nächste Woche
 
 4. w-Python
+  - MP hat bereits über grundliegende Datentypen und Operatoren geschrieben. Es folgen Containertypen und typische Operationen (Loops, Funktionen schreiben)
 
 **Treffen am 17.12.2024 (Protokoll: FB)**
 1. Aktuelles
