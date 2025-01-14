@@ -1,4 +1,4 @@
-**Treffen am TBD März 2025 (FH Dortmund)** 
+**Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Projektstatus
 2. Videoaufnahmen für das Teaser-/Projektvideo
 
