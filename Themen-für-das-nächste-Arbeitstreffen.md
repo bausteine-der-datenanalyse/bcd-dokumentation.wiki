@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 05.02.2025 (Protokoll: MP)**
+1. Aktuelles
+2. HTML mit Mermaid rendern
+
 **Treffen am 08.01.2025 (Protokoll: MF)**
 1. Aktuelles
 2. BCD Logo
