@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 26.02.2025 (Protokoll: MP)**
+**Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
 2. HTML mit Mermaid rendern
 
