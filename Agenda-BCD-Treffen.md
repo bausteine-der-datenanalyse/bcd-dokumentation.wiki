@@ -1,6 +1,8 @@
 **Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Projektstatus
-2. Videoaufnahmen für das Teaser-/Projektvideo
+2. Aktualisierung Quarto auf neue gemeinsame Version (wg. Barrierefreiheit)
+3. (Neue) Probleme mit Mermaid (entfällt ggf. durch 2.)
+4. Videoaufnahmen für das Teaser-/Projektvideo
 
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
 
