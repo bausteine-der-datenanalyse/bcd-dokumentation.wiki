@@ -2,9 +2,10 @@
 
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
-2. HTML mit Mermaid rendern
-3. Brainstorming zu Matthias' Musterlösungswünschen (Erläuterung durch Florian)
-4. Umgang mit Daten/Datenquellen, die wir nicht hochladen dürfen, aber essentiell für Inhalt der Bausteine sind (Erläuterung durch Florian)
+2. Brainstorming zu Matthias' Musterlösungswünschen (Erläuterung durch Florian)
+3. Umgang mit Daten/Datenquellen, die wir nicht hochladen dürfen, aber essentiell für Inhalt der Bausteine sind (Erläuterung durch Florian)
+4. HTML mit Mermaid rendern
+5. Videoskript w-python
 
 **Treffen am 08.01.2025 (Protokoll: MF)**
 1. Aktuelles
