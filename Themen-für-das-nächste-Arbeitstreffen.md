@@ -2,10 +2,33 @@
 
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
+
 2. Brainstorming zu Matthias' Musterlösungswünschen (Erläuterung durch Florian)
+  - MB stellt in den Moodle-Kursen Links zu den Übungsblättern bereit. Die Links werden per GitHub-Action aus .qmds erstellt. 
+  - MB möchte, dass wenn die Studis eine Lösung einreichen, die Musterlösung verfügbar ist.
+  - Die Musterlösung wird auch aus .qmds erstellt und der Link ist "verschlüsselt" (dass man ihn nicht erraten kann).
+  - Im Repository sieht man die Musterlösung trotzdem
+
+Mögliche Lösungen
+  - private / extra Repos für die Musterlösungen (können aber nicht so leicht bearbeitet werden)
+    - GitHub pages funktioniert nicht mit privaten Unterrepos
+
 3. Umgang mit Daten/Datenquellen, die wir nicht hochladen dürfen, aber essentiell für Inhalt der Bausteine sind (Erläuterung durch Florian)
+
+  - bspw. Verkehrsdaten
+  - Dummy-Daten erstellen mit runif (sd = Originaldaten, mean = Originaldaten)
+  - Daten im Skript runterladen und die Auswertung lokal machen
+  - einfach mal fragen, ob man für das Lehrprojekt die Daten nutzen und im Repo zur Verfügung stellen kann
+
 4. HTML mit Mermaid rendern
+
+  - Das Problem ist, dass Marmaid eine Chromium-Instanz aufruft, um die Grafiken zu rendern und das stürzt zufällig ab. Dafür gibt es bereits Quarto Issues.
+  - Beim Rendern auf GitHub kommen Warnungen
+  - --> Als Bilder einbinden
+
 5. Videoskript w-python
+
+  - MP sendet das Skript MF zu
 
 **Treffen am 08.01.2025 (Protokoll: MF)**
 1. Aktuelles
