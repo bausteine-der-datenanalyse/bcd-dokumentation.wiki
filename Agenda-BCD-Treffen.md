@@ -15,7 +15,7 @@
     - **--> Workshop Datenanalyse mit Python (/R) --> 2-3 Bausteine bearbeiten & anschließend evaluieren lassen**
 
 5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
-  - ab 10:30/spätestens 11 Uhr 
+   - ab 10:30/spätestens 11 Uhr 
 6. Gruppenfoto (wenn alle da sind)
 
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
