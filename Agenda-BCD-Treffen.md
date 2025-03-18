@@ -1,7 +1,7 @@
 **Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Projektstatus und Sachstandsbericht (MP)
 2. Aktualisierung Quarto auf neue gemeinsame Version (wg. Barrierefreiheit) (MP + Marc S.)
-3. (Neue) Probleme mit Mermaid (entfällt ggf. durch 2.) (MP + MF)
+3. Neue Probleme mit Mermaid (MP + MF)
 4. Evaluation im SoSe - wer welchen Baustein? Wo veröffentlichen? (alle)
 5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
 
