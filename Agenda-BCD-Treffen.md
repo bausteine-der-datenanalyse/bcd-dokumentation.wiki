@@ -20,7 +20,10 @@
 
 5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
    - ab 10:30/spätestens 11 Uhr 
-6. Gruppenfoto (wenn alle da sind)
+6. Themenfindung für das nächste Treffen
+   - online
+   - Präsenz
+7. Gruppenfoto (wenn alle da sind)
 
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
 
