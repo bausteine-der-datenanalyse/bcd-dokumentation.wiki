@@ -3,7 +3,17 @@
 2. Aktualisierung Quarto auf neue gemeinsame Version (wg. Barrierefreiheit) (MP + Marc S.)
 3. Neue Probleme mit Mermaid (MP + MF)
 4. Evaluation im SoSe - wer welchen Baustein? Wo veröffentlichen? (alle)
+  - Vorstellung auf Konferenz (welche, wann?)
+  - <https://www.data2day.de/>
+    - Karlsruhe 4. & 5. November 2025
+    - Programmiersprachen Python, R & ...
+    - Call for Proposals bis zum 12. Mai 2025: Vorschläge für Vorträge und ganztägige Workshops. Erwünscht sind Grundlagen für den Einstieg in Data Science und Machine Learning für Data Beginners oder tiefer greifende Informationen zu Architekturen, Prozessen und Vorgehensmodellen für Data Professionals.
+    - Themenanregungen unter <https://www.data2day.de/cfp.php>
+    - Abstracts (ca. 400 bis 700 Zeichen) bis zum 12.05.2025. Die Bewerbung unterstützendes Zusatzmaterial (Lang-Abstracts, Slides, Aufsätze etc.) ist ebenfalls willkommen.
+    - Akzeptierte Sprecher erhalten die Kosten für An- und Abreise im Rahmen eines 2.-Klasse-Bahnfahrscheins innerhalb Deutschlands sowie eine Übernachtungspauschale. Workshop-Trainer erhalten zusätzlich eine finanzielle Vergütung. 
+
 5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
+6. Gruppenfoto (wenn alle da sind)
 
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
 
