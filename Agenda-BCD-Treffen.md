@@ -21,8 +21,8 @@
 5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
    - ab 10:30/spätestens 11 Uhr 
 6. Themenfindung für das nächste Treffen
-   - online
-   - Präsenz
+   - online 12.05. 09:00 Uhr
+   - Präsenz - passend zum Videodreh der Wuppertaler in Dortmund
 7. Neue Probleme mit GitHub (Mermaid, schemdraw, ?!) (MP + MF)
 8. Gruppenfoto (wenn alle da sind)
 
