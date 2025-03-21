@@ -6,8 +6,7 @@
   - getestete Version (lokal): 1.5.57
   - aktuelle Version: 1.6.42
 
-4. Neue Probleme mit GitHub (Mermaid, schemdraw, ?!) (MP + MF)
-5. Evaluation im SoSe - wer welchen Baustein? Wo veröffentlichen? (alle)
+4. Evaluation im SoSe - wer welchen Baustein? Wo veröffentlichen? (alle)
   - Vorstellung auf Konferenz (welche, wann?)
   - <https://www.data2day.de/>
     - Karlsruhe 4. & 5. November 2025
@@ -19,11 +18,12 @@
 
     - **--> Workshop Datenanalyse mit Python (/R) --> 2-3 Bausteine bearbeiten & anschließend evaluieren lassen**
 
-6. Videoaufnahmen für das Teaser-/Projektvideo (alle)
+5. Videoaufnahmen für das Teaser-/Projektvideo (alle)
    - ab 10:30/spätestens 11 Uhr 
-7. Themenfindung für das nächste Treffen
+6. Themenfindung für das nächste Treffen
    - online
    - Präsenz
+7. Neue Probleme mit GitHub (Mermaid, schemdraw, ?!) (MP + MF)
 8. Gruppenfoto (wenn alle da sind)
 
 **Treffen am 11. Dezember 15 Uhr (Bochum Innenstadt)** 
