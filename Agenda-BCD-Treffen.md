@@ -8,7 +8,7 @@
     1. ORCA.nrw erstellt eine **Pressemappe** für die klassische Printpresse
     2. Für Instagram und LinkedIn soll ein **30-sekündiges Teaser-Video im Hochformat** gedreht werden (mit Videolabor abgesprochen: Schnitt aus Teaservideo)
     3. Projektvorstellung durch **kurze Textgeschichte** nach Kurzinterview (wie <https://www.orca.nrw/blog/oer-tippdesmonats/maerz-25-weniger-plagiate-durch-sinnvolle-praevention-plagstop-nrw/>)
-  * **Vorschläge für weitere Medien erwünscht (Fachpresse [keine Journale] wie studentische Magazine, Fachmagazine für Elektriker in Ausbildung, Podcasts)**
+  * **Vorschläge für weitere Medien erwünscht** (Fachpresse [keine Journale] wie studentische Magazine, Fachmagazine für Elektriker in Ausbildung, Podcasts)
 
 2. Projektstatus und Sachstandsbericht (MP)
 3. Aktualisierung Quarto auf neue gemeinsame Version (wg. Barrierefreiheit) (MP + Marc S.)
