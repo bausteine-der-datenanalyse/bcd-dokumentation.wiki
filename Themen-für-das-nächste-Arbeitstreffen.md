@@ -1,5 +1,10 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 09.04.2025 13 Uhr (Protokoll: FB)**
+1. Aktuelles
+
+2. Abgabemodalitäten ORCA.nrw oder wie kriegen wir BCD in ein ILIAS-/Moodle-Format?
+
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
 
