@@ -5,6 +5,8 @@
 
 2. Abgabemodalitäten ORCA.nrw oder wie kriegen wir BCD in ein ILIAS-/Moodle-Format?
 
+3. Geplottete Elemente für ein Book irgendwie als Action erzeugen und nicht in einem figure-html Ordner hochladen?
+
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
 
