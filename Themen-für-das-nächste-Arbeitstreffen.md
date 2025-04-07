@@ -7,6 +7,8 @@
 
 3. Geplottete Elemente für ein Book irgendwie als Action erzeugen und nicht in einem figure-html Ordner hochladen?
 
+4. Ordnerstruktur und Aufteilung in der Dateien in Skript und Aufgaben
+
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
 
