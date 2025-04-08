@@ -9,6 +9,8 @@
 
 4. Ordnerstruktur und Aufteilung in der Dateien in Skript und Aufgaben
 
+  - MP: Kann ich ein neues Repo anlegen oder muss ich etwas beachten?
+
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
 
