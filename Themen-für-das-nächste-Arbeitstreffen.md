@@ -3,13 +3,26 @@
 **Treffen am 09.04.2025 13 Uhr (Protokoll: FB)**
 1. Aktuelles
 
+Evaluation in Dortmund hat nun 5 Teilnehmer erreicht.
+
 2. Abgabemodalitäten ORCA.nrw oder wie kriegen wir BCD in ein ILIAS-/Moodle-Format?
+
+Eine Abgabedatei (entweder ILIAS oder Moodle, vermutlich Moodle). 
+Lösungsideen:
+  * Wir speichern stupide alles
+  * Wir erstellen Kurse mit Links
 
 3. Geplottete Elemente für ein Book irgendwie als Action erzeugen und nicht in einem figure-html Ordner hochladen?
 
+Erwartungen aufschreiben für weitere Besprechung mit MF.
+
 4. Ordnerstruktur und Aufteilung in der Dateien in Skript und Aufgaben
 
+* Punkt für die Agenda des nächsten Onlinetreffens.
+* Momentane Vorlage ist das umgearbeitete Repository für Energiedatenanalyse von MF
+
   - MP: Kann ich ein neues Repo anlegen oder muss ich etwas beachten?
+    * QMDs in Unterordner, Index.qmd im Hauptordner
 
 **Treffen am 12.03.2025 11 Uhr (Protokoll: MP)**
 1. Aktuelles
