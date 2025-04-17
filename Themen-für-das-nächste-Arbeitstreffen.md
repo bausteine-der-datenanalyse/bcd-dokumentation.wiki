@@ -1,5 +1,8 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
+1. Aktuelles
+
 **Treffen am 09.04.2025 13 Uhr (Protokoll: FB)**
 1. Aktuelles
 
