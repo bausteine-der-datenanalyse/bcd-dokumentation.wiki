@@ -1,7 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 **Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
-1. Aktuelles
+1. Florian fehlt im Zitiervorschlag in allen Bausteinen
+2. Verkehrsdaten rendert seltsam. Branch wird neu aufgesetzt.
+3. Numpy Fitting scheint in der neuen Verion im Output ncht os trivial zu sein. Einfachheit in der Bedienung wie bei R ist nicht gegeben.
 
 **Treffen am 09.04.2025 13 Uhr (Protokoll: FB)**
 1. Aktuelles
