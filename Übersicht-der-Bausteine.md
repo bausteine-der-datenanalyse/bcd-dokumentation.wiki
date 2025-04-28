@@ -15,5 +15,6 @@
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [w-python](https://github.com/bausteine-der-datenanalyse/w-python) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python/actions/workflows/build_n_deploy.yml/badge.svg) |
+| [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen/actions/workflows/build_n_deploy.yml/badge.svg) |
