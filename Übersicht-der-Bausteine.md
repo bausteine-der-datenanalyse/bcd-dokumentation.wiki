@@ -2,6 +2,7 @@
 
 | Repository | Build-Status |
 |------------|--------------|
+| [a-auswertung_fds_daten](https://github.com/bausteine-der-datenanalyse/a-auswertung_fds_daten) | ![Build](https://github.com/bausteine-der-datenanalyse/a-auswertung_fds_daten/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [a-energiedatenanalyse](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [a-sensordatenanalyse](https://github.com/bausteine-der-datenanalyse/a-sensordatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-sensordatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) |
 | [a-sicherheitsanalyse](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse/actions/workflows/build_n_deploy.yml/badge.svg) |
