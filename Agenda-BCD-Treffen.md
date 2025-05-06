@@ -2,13 +2,14 @@
 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse
 
-2. Fahrplan für die Fertigstellung der Bausteine
+2. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben?
+
+3. Poster für die Isfeh (SA)
+
+4. Fahrplan für die Fertigstellung der Bausteine
 
     - Vertragslaufzeiten (Stand Antrag auf Weiterbeschäftigung)
     - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
-
-3. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben?
-4. Poster für die Isfeh (SA)
 
 **Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse
