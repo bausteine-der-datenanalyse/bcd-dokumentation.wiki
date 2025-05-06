@@ -1,12 +1,12 @@
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
-1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse
+1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse (MP)
 
-2. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben?
+2. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben? (MF / MP)
 
 3. Poster für die Isfeh (SA)
 
-4. Fahrplan für die Fertigstellung der Bausteine
+4. Fahrplan für die Fertigstellung der Bausteine (MP)
 
     - Vertragslaufzeiten (Stand Antrag auf Weiterbeschäftigung)
     - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
