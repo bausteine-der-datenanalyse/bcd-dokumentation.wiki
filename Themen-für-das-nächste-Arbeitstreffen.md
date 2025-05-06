@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
-**Treffen am 07.05.2025 11 Uhr (Protokoll: MP)**
+**Treffen am 07.05.2025 10 Uhr (Protokoll: MP)**
 1. Marc stellt Bausteinübersicht vor
 2. Projektabschlussplanung (MP)
 3. Stand der Anträge auf Weiterbeschäftigung
