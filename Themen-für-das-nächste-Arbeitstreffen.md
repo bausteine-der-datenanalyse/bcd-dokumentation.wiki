@@ -6,6 +6,8 @@
   - Stand der Anträge auf Weiterbeschäftigung
   - Status Videodrehs
 
+3. merge m-sensordatenanalyse (MP, MF)
+
 **Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
 1. Florian fehlt im Zitiervorschlag in allen Bausteinen
 2. Sicherheitsanalyse rendert seltsam. Branch wird neu aufgesetzt.
