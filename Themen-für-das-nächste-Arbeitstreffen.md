@@ -2,7 +2,8 @@
 
 **Treffen am 07.05.2025 11 Uhr (Protokoll: MP)**
 1. Marc stellt Bausteinübersicht vor
-2. Fahrplan von Mike?
+2. Projektabschlussplanung (MP)
+3. Stand der Anträge auf Weiterbeschäftigung
 
 **Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
 1. Florian fehlt im Zitiervorschlag in allen Bausteinen
