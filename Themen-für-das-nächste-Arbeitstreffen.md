@@ -4,6 +4,7 @@
 1. Marc stellt Bausteinübersicht vor
 2. Projektabschlussplanung (MP)
   - Stand der Anträge auf Weiterbeschäftigung
+  - Status Videodrehs
 
 **Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
 1. Florian fehlt im Zitiervorschlag in allen Bausteinen
