@@ -8,6 +8,7 @@
     - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
 
 3. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben?
+4. Poster für die Isfeh (SA)
 
 **Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse
