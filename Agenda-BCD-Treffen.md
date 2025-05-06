@@ -4,7 +4,8 @@
 
 2. Fahrplan für die Fertigstellung der Bausteine
 
-    - welche Bausteine sollen wann abgeschlossen sein?
+    - Vertragslaufzeiten (Stand Antrag auf Weiterbeschäftigung)
+    - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
 
 3. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben?
 
