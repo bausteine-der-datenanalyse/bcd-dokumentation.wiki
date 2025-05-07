@@ -1,6 +1,6 @@
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
-1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse (MP)
+1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse (MP / MF)
 
 2. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben? (MF / MP)
 
