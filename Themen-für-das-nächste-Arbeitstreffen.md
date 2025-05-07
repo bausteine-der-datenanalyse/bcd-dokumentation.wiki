@@ -17,7 +17,7 @@
     - MF: Dreht die Videos vermutlich alleine wg. Terminproblemen LA (mit Videolabor in Dortmund)
     - FB: SS und MB wollen ein anderes Format: Screencasts
 
-3. Backup-Dateien
+3. ILIAS-/Moodle-Backup-Dateien für ORCA.nrw
   - MF hat Funktionalität getestet, FB müsste einen Testkurs beantragen, MP hat noch keine Rückmeldung vom ILIAS-Team erhalten.
   - MF testet noch einmal mit Baustein-HTML und ganzem Repo
 
