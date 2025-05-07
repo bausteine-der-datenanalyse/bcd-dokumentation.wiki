@@ -21,7 +21,7 @@
   - MF hat Funktionalität getestet, FB müsste einen Testkurs beantragen, MP hat noch keine Rückmeldung vom ILIAS-Team erhalten.
   - MF testet noch einmal mit Baustein-HTML und ganzem Repo
 
-3. merge m-sensordatenanalyse (MP, MF)
+4. merge m-sensordatenanalyse (MP, MF)
 
 **Treffen am 17.04.2025 11 Uhr (Protokoll: MF)**
 1. Florian fehlt im Zitiervorschlag in allen Bausteinen
