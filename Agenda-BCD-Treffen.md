@@ -4,9 +4,11 @@
 
 2. Ordnerstruktur: Unterordner aufgaben - alle Aufgaben oder Klausur- und Übungsaufgaben? (MF / MP)
 
-3. Poster für die Isfeh (SA)
+3. Bausteinübersicht - Vorstellung und Klärung, ob Bochumer Bausteine online gebaut werden sollen (MF)
 
-4. Fahrplan für die Fertigstellung der Bausteine (MP)
+4. Poster für die Isfeh (SA)
+
+5. Fahrplan für die Fertigstellung der Bausteine (MP)
 
     - Vertragslaufzeiten (Stand Antrag auf Weiterbeschäftigung)
     - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
