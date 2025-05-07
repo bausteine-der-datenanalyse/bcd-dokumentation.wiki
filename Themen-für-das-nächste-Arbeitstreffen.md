@@ -2,9 +2,24 @@
 
 **Treffen am 07.05.2025 10 Uhr (Protokoll: MP)**
 1. Marc stellt Bausteinübersicht vor
+  - Wenn es eine action gibt, prüft die Funktion, ob die letzte Ausführung erfolgreich war.
+  - Frage: Sollen die Bochumer Bausteine online gebaut werden? --> Im nächsten Projekttreffen am 12. Mai klären.
+  - Praktisch: Die Übersicht besteht aus den Links auf das Repository
+
 2. Projektabschlussplanung (MP)
   - Stand der Anträge auf Weiterbeschäftigung
+    - MP: Rückmeldung zur Übergabe an die Gremien idealerweise am Freitag
+    - FB: Keine offizielle Rückmeldung von Personalabteilung, 2 Jahre Laufzeit wären bis Mitte November 2025 + ggf. unverausgabte Mittel für SHK
+    - MF: ab Oktober eine Promotionsstelle bei Lukas (3/4 Stelle)
+    --> klären, ob und wie Beschäftigung in BCD möglich und falls ja, mit welchem Umfang
+    --> MP stößt trilateralen Austausch der Finanz- und Personalabteilungen an, um zu schauen welche Mittel noch verfügbar sind und umverteilt werden können (Hinweis auf Promotionsstelle, Hinweis auf Elternzeit)
   - Status Videodrehs
+    - MF: Dreht die Videos vermutlich alleine wg. Terminproblemen LA (mit Videolabor in Dortmund)
+    - FB: SS und MB wollen ein anderes Format: Screencasts
+
+3. Backup-Dateien
+  - MF hat Funktionalität getestet, FB müsste einen Testkurs beantragen, MP hat noch keine Rückmeldung vom ILIAS-Team erhalten.
+  - MF testet noch einmal mit Baustein-HTML und ganzem Repo
 
 3. merge m-sensordatenanalyse (MP, MF)
 
