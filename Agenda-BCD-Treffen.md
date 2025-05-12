@@ -6,17 +6,17 @@
 
 3. Bausteinübersicht - Vorstellung und Klärung, ob Bochumer Bausteine online gebaut werden sollen (MF)
 
-4. Poster für die Isfeh (SA)
+4. Projektstatus
 
-5. Projektstatus
-
-6. Fahrplan für die Fertigstellung der Bausteine (MP)
+5. Fahrplan für die Fertigstellung der Bausteine (MP)
 
     - Vertragslaufzeiten (Stand Antrag auf Weiterbeschäftigung)
     - welche Bausteine sollen wann abgeschlossen sein? (Aufwandspoker)
       - Videodrehs
 
-7. Terminfindung nächstes Treffen
+6. Terminfindung nächstes Treffen
+
+7. Poster für die Isfeh (SA)
 
 **Treffen am 21. März 2025, 10 - 12 Uhr (FH Dortmund, 44139 Dortmund, Sonnenstraße 96 Haus E)** 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse
