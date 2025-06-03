@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+
+**Treffen am 04.06.2025 10 Uhr (Protokoll: MP)**
+1. Ursachensuche merge conflict m-Sensordatenanalyse
+
 **Treffen am 07.05.2025 10 Uhr (Protokoll: MP)**
 1. Marc stellt Bausteinübersicht vor
   - Wenn es eine action gibt, prüft die Funktion, ob die letzte Ausführung erfolgreich war.
