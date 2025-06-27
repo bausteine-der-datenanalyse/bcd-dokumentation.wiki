@@ -1,6 +1,8 @@
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
 
+1. Präsentation "Übersetzter NumPy-Baustein (MF)
+
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse (MP / MF)
