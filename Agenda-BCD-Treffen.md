@@ -1,7 +1,13 @@
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
 
-1. Präsentation "Übersetzter NumPy-Baustein (MF)
+1. Projektstatus
+  - Mittelweiterleitung
+
+2. Präsentation "Übersetzter NumPy-Baustein (MF)
+
+3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen
+  - Termin, Inhalt (Sprache), wer macht was?
 
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
