@@ -4,6 +4,7 @@
 1. Aktuelles
 
   - Mittelweiterleitung
+  - Präsenztreffen: Anreise und Agenda
 
 2. Veröffentlichung im Journal of Computational Science Education https://jocse.org/
   
