@@ -1,5 +1,20 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 02.07.2025 10 Uhr (Protokoll: FB)**
+1. Aktuelles
+
+  - Mittelweiterleitung
+
+2. Veröffentlichung im Journal of Computational Science Education https://jocse.org/
+  
+- Repräsentation der verschiedenen Bausteine (Python vs. R; enzyklopädische vs. zugängliche Werke; thematischer Schwerpunkt - idealerweise Lernpfad aus w-, m- und a-Bausteinen)
+  - Evaluation, Erfahrungsberichte ?!
+  - Wer schreibt (mit)? Wer hat Zeit?
+
+3. (digitale) Konferenz mit den LOI-Hochschulen / Landeshochschulen
+
+  - Planung: Termin, Inhalt, Zuständigkeit - was ist überhaupt realistisch?
+
 
 **Treffen am 04.06.2025 10 Uhr (Protokoll: MP)**
 1. Ursachensuche merge conflict m-Sensordatenanalyse
