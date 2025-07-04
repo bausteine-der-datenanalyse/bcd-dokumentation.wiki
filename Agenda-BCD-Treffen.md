@@ -9,6 +9,8 @@ Sprockhövel
 3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen
   - Termin, Inhalt (Sprache), wer macht was?
 
+4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/
+
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
 1. Austausch ORCA.nrw - BCD wg. Veröffentlichung der Projektergebnisse (MP / MF)
