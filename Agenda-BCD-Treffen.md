@@ -4,6 +4,7 @@ Sprockhövel
 1. Projektstatus
   - Mittelweiterleitung
   - BCD Teaser-Video
+  - TIB Videoportal
 
 2. Präsentation "Übersetzter NumPy-Baustein (MF)
 
