@@ -1,19 +1,19 @@
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
 
-1. Projektstatus
+1. Projektstatus (MP)
   - Mittelweiterleitung
   - BCD Teaser-Video
   - TIB Videoportal
 
 2. Präsentation "Übersetzter NumPy-Baustein (MF)
 
-3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen
+3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen (MP)
   - Termin, Inhalt (Sprache), wer macht was?
 
-4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/
+4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/ (MP)
 
-5. Terminfindung nächstes Treffen
+5. Terminfindung nächstes Treffen (MP)
 
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
