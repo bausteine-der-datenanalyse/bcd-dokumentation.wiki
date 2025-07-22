@@ -7,10 +7,26 @@ Sprockhövel
   - BCD Teaser-Video
   - TIB Videoportal
 
+Zwischenbericht im März 26 und Abschlussbericht im August 26. 
+
+Stand Videos: 
+* Wuppertal dreht spätestens im August über das Videoteam der Uni Dortmund
+* Bochum dreht selbständig
+
+TIB Videoportal :
+Video sind jetzt hochgeladen. Datenschutzerklärung hat gefehlt.
+
 2. Präsentation "Übersetzter NumPy-Baustein (MF)
+Leicht umzusetzen mit CHatGPT. Alex (Student in WUppertal) hat dies bereits getestet. 4 Bausteine aus 
+Wuppertal sind grade in der Umformung. Bausteine müssen dann nochmal Kontroll gelesen werden. Wuppertal
+übersetzt den Baustein Energiedatenanalyse probeweise als preview für Dortmund und übernimmt dann die restliche 
+Übersetzung.
 
 3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen (MP)
   - Termin, Inhalt (Sprache), wer macht was?
+
+Lukas bietet an, dass wir die Englische Veranstaltung im vorlauf der Summerschool
+
 
 4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/ (MP)
 
