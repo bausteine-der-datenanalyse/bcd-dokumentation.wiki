@@ -25,27 +25,35 @@ Wuppertal sind grade in der Umformung. Bausteine müssen dann nochmal Kontroll g
 3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen (MP)
   - Termin, Inhalt (Sprache), wer macht was?
 Vorschlag: Format für die Konferenz mit den Hochschulen
-• Insgesamt 1 Stunde (ggf. 1x Deutsch, 1x Englisch)
-• Einführungsvortrag
-o Modularer Aufbau
-o Lernpfad
-o einen einfachen Baustein zeigen, dann einen schwierigen
-o Evaluationsergebnisse einarbeiten, sofern verfügbar
-• Anschließend 3 Break-Out-Sessions
-o R (FB + MB)
-o Python (MP + Lukas)
-o Allgemein: Technische Fragen und so (MF + Simone)
-o Lotse Hauptsitzung (SS)
- hier können und sollen Fragen gestellt werden
+* Insgesamt 1 Stunde (ggf. 1x Deutsch, 1x Englisch)
+* Einführungsvortrag
+* Modularer Aufbau
+* Lernpfad
+* einen einfachen Baustein zeigen, dann einen schwierigen
+* Evaluationsergebnisse einarbeiten, sofern verfügbar
+* Anschließend 3 Break-Out-Sessions
+* R (FB + MB)
+* Python (MP + Lukas)
+* Allgemein: Technische Fragen und so (MF + Simone)
+* Lotse Hauptsitzung (SS)
+* hier können und sollen Fragen gestellt werden
 Lukas bietet an, dass wir die Englische Veranstaltung im vorlauf der Summerschool durchführen.
 
 
 4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/ (MP)
-* Gemeinsames Overleaf-Dokument. 
-* Maik schaut sich das ganze mal an.
+Projektbeschreibung, idealerweise mit Erfahrungsbericht eines Studierenden,
+•	LaTeX-Vorlage, max 15 Seiten
+•	Ich setze mich Freitag an den ersten Aufschlag, dann Ergänzung / Korrektur MF, FB
+•	Antragsskizze, Evaluation, sonst was.
+* Overleaf-Dokument anlegen (Macht Lukas)
 
 5. Terminfindung nächstes Treffen (MP)
-26.09.2025 - 
+* Online-Treffen, September: 29.09. 9 Uhr, Lukas lädt ein
+
+6. Sonstiges
+* Aufruf an alle: Bausteine evaluieren lassen
+
+***
 
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
