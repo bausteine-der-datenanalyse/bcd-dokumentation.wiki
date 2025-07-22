@@ -24,13 +24,28 @@ Wuppertal sind grade in der Umformung. Bausteine müssen dann nochmal Kontroll g
 
 3. BCD-Ergebnispräsentation / (digitaler) Workshop mit den Landes- und LOI-Hochschulen (MP)
   - Termin, Inhalt (Sprache), wer macht was?
-
-Lukas bietet an, dass wir die Englische Veranstaltung im vorlauf der Summerschool
+Vorschlag: Format für die Konferenz mit den Hochschulen
+• Insgesamt 1 Stunde (ggf. 1x Deutsch, 1x Englisch)
+• Einführungsvortrag
+o Modularer Aufbau
+o Lernpfad
+o einen einfachen Baustein zeigen, dann einen schwierigen
+o Evaluationsergebnisse einarbeiten, sofern verfügbar
+• Anschließend 3 Break-Out-Sessions
+o R (FB + MB)
+o Python (MP + Lukas)
+o Allgemein: Technische Fragen und so (MF + Simone)
+o Lotse Hauptsitzung (SS)
+ hier können und sollen Fragen gestellt werden
+Lukas bietet an, dass wir die Englische Veranstaltung im vorlauf der Summerschool durchführen.
 
 
 4. Veröffentlichung im Journal of Computational Science Education https://jocse.org/ (MP)
+* Gemeinsames Overleaf-Dokument. 
+* Maik schaut sich das ganze mal an.
 
 5. Terminfindung nächstes Treffen (MP)
+26.09.2025 - 
 
 **Treffen am 12. Mai 2025, 09 - 10 Uhr Online** 
 
