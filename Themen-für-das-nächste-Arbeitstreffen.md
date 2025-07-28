@@ -1,5 +1,24 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 30.07.2025 10 Uhr (Protokoll: MF)**
+1. Aktuelles
+
+2. Übersicht Bausteine
+  - Wir brauchen eine Seite, auf der Interessierte sich die verfügbaren Bausteine anschauen können
+  - Namen auf Kanban-Board, Repositorien, Übersicht der Bausteine vereinheitlichen & ggf. aufräumen
+  - Stichpunkte:
+    - a-auswertung_fds_daten (Unterstriche ersetzen, == a-brandanalyse?!)
+    - a-Datenanalyse mit ChatGPT (Leerzeichen in URL ersetzen, klein schreiben)
+    - Bausteine mit Präfix bcd- & Suffix BO anpassen (korrekte Präfixe, Suffix streichen, Leerzeichen entfernen)
+    - w-python-minimal (Unterschied zu w-python - behalten, eigener Baustein?!)
+    - w-matplotlib-uni-dortmund (?!)
+  - Fürs Protokoll: Keine PDF-Inhalte mehr
+
+3. Übersetzung der Bausteine
+  - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine im selben Repository
+  - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich und praktikabel?!
+
+
 **Treffen am 02.07.2025 10 Uhr (Protokoll: FB)**
 1. Aktuelles
 
