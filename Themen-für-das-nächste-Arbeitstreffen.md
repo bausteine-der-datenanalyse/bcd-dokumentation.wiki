@@ -13,11 +13,19 @@
     - w-python-minimal (Unterschied zu w-python - behalten, eigener Baustein?!)
     - w-matplotlib-uni-dortmund (?!)
   - Fürs Protokoll: Keine PDF-Inhalte mehr
+  - Übersicht werden wir auch als Material für Interessierte benötigen.
 
 3. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine im selben Repository
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich und praktikabel?!
 
+4. TIB AV
+  - Videos sind verfügbar - Untertitel wurden automatisch erstellt
+  - Lizenzvereinbarung für CC BY 4.0 / CC BY 3.0 von allen Personen im Video benötigt
+  - Einbetten klappt nicht
+    - {{< video https://av.tib.eu/media/70436 >}}
+    - {{< video https://av.tib.eu/player/70436 >}}
+    - <iframe width="560" src="https://av.tib.eu/player/70436" allow="fullscreen" style="aspect-ratio: 16 / 9;"></iframe>
 
 **Treffen am 02.07.2025 10 Uhr (Protokoll: FB)**
 1. Aktuelles
