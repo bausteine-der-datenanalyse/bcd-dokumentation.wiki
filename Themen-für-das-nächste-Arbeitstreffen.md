@@ -21,7 +21,7 @@
 
 4. TIB AV
   - Videos sind verfügbar - Untertitel wurden automatisch erstellt
-  - Lizenzvereinbarung für CC BY 3.0 von allen Personen im Video benötigt
+  - Lizenzvereinbarung für CC BY 3.0 / 4.0 von allen Personen im Video benötigt
   - Einbetten klappt nicht
     - {{< video https://av.tib.eu/media/70436 >}}
     - {{< video https://av.tib.eu/player/70436 >}}
