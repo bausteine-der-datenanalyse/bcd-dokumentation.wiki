@@ -20,7 +20,7 @@
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich und praktikabel?!
 
 4. TIB AV
-  - Videos sind verfügbar - Untertitel wurden automatisch erstellt
+  - Videos sind verfügbar - Untertitel wurden automatisch erstellt (Deutsch + Englisch)
   - Lizenzvereinbarung für CC BY 3.0 / 4.0 von allen Personen im Video benötigt
   - Einbetten klappt nicht
     - {{< video https://av.tib.eu/media/70436 >}}
