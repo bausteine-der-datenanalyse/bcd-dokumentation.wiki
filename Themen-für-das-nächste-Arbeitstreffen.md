@@ -26,6 +26,7 @@
     - {{< video https://av.tib.eu/media/70436 >}}
     - {{< video https://av.tib.eu/player/70436 >}}
     - <iframe width="560" src="https://av.tib.eu/player/70436" allow="fullscreen" style="aspect-ratio: 16 / 9;"></iframe>
+    - Download-Link abgreifen (ähnlich zu: https://www.hsbi.de/elearning/goto.php?target=fold_1227966)
 
   - DOI der Serie: https://doi.org/10.5446/s_1954
   - a-energiedatenanalyse
