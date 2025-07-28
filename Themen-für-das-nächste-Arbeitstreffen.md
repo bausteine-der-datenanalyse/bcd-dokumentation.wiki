@@ -27,6 +27,13 @@
     - {{< video https://av.tib.eu/player/70436 >}}
     - <iframe width="560" src="https://av.tib.eu/player/70436" allow="fullscreen" style="aspect-ratio: 16 / 9;"></iframe>
 
+  - DOI der Serie: https://doi.org/10.5446/s_1954
+  - a-energiedatenanalyse
+    - Bausteinvideos BCD.nrw (2) https://doi.org/10.5446/70437
+    - Bausteinvideos BCD.nrw (1) https://doi.org/10.5446/70436
+
+
+
 **Treffen am 02.07.2025 10 Uhr (Protokoll: FB)**
 1. Aktuelles
 
