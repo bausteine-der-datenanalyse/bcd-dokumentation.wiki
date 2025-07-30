@@ -2,6 +2,7 @@
 
 **Treffen am 30.07.2025 10 Uhr (Protokoll: MF)**
 1. Aktuelles
+- 
 
 2. Übersicht Bausteine
   - Wir brauchen eine Seite, auf der Interessierte sich die verfügbaren Bausteine anschauen können
@@ -15,9 +16,18 @@
   - Fürs Protokoll: Keine PDF-Inhalte mehr
   - Übersicht werden wir auch als Material für Interessierte benötigen.
 
+* Aktualisieren de Übersichts Seite in Github (bis 08.08.25) https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
+* Wie Englische Bausteine benennen in Übersicht
+* Aufräumen der Repositories
+    * Bausteine die irgendwie privater Natur sind werde aus dem Repo genommen (Matplotlib, Bausteine montieren, book builder)
+* Florian füllt Abschlussbericht aus
+
 3. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine im selben Repository
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich und praktikabel?!
+
+* Eigentlich sollten zumindest ein paar Anwendungsbausteine übersetzt werden sollen. Werden das nochmal im Projekttreffen erarbeiten
+* Bepsrechung im nächsten Projekttreffen
 
 4. TIB AV
   - Videos sind verfügbar - Untertitel wurden automatisch erstellt (Deutsch + Englisch)
@@ -27,12 +37,12 @@
     - {{< video https://av.tib.eu/player/70436 >}}
     - <iframe width="560" src="https://av.tib.eu/player/70436" allow="fullscreen" style="aspect-ratio: 16 / 9;"></iframe>
     - Download-Link abgreifen (ähnlich zu: https://www.hsbi.de/elearning/goto.php?target=fold_1227966)
+* Iframe Variante nicht in Preview sichtbar aber in HTML selber dann nutzbar
 
   - DOI der Serie: https://doi.org/10.5446/s_1954
   - a-energiedatenanalyse
     - Bausteinvideos BCD.nrw (2) https://doi.org/10.5446/70437
     - Bausteinvideos BCD.nrw (1) https://doi.org/10.5446/70436
-
 
 
 **Treffen am 02.07.2025 10 Uhr (Protokoll: FB)**
