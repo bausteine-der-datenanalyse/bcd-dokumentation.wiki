@@ -4,7 +4,8 @@
 2. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich/wünschenswert
-  - wenigstens 2-3 Anwendungsbausteine bis Abgabe, weitere Bausteine könnten nachfolgend übersetzt werden 
+  - wenigstens 2-3 Anwendungsbausteine bis Abgabe, weitere Bausteine könnten nachfolgend übersetzt werden
+  - Umgang mit "schwierigen" Bausteinen: mglw. professioneller Übersetzungsdienst aus Restmitteln (Beschäftigungslücke BO?!) 
 
 
 
