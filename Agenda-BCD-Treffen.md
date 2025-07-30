@@ -2,7 +2,7 @@
 1. Aktuelles
 
 2. Übersetzung der Bausteine
-  - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine im selben Repository
+  - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich
   - wenigstens 2-3 Anwendungsbausteine, Weitere können nachfolgend übersetzt werden 
 
