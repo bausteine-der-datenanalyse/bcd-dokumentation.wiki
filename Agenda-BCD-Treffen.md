@@ -1,3 +1,13 @@
+**Treffen am 26.09.2025 online** 
+1. Aktuelles
+
+2. Übersetzung der Bausteine
+  - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine im selben Repository
+  - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich
+  - wenigstens 2-3 Anwendungsbausteine, Weitere können auch 
+
+
+
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
 
