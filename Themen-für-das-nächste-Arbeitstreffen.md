@@ -1,5 +1,9 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
+**Treffen am 06.08.2025 13 Uhr (Protokoll: fällt aus :-) )**
+
+1. Rückblick aufs Projekt
+
 **Treffen am 30.07.2025 10 Uhr (Protokoll: MF)**
 1. Aktuelles
 - 
