@@ -4,7 +4,7 @@
 |------------|--------------|----------|
 | [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
-| [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/build_n_deploy.yml/badge.svg) | Pseudocode |
+| [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/main.yml/badge.svg) | Pseudocode |
 | [w-python](https://github.com/bausteine-der-datenanalyse/w-python) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
