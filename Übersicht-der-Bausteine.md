@@ -1,4 +1,4 @@
-# Übersicht der Bausteine
+# Übersicht der deutschsprachigen Bausteine
 
 | Repository | Build-Status | Language |
 |------------|--------------|----------|
