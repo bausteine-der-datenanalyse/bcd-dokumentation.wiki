@@ -2,6 +2,7 @@
 
 | Repository | Build-Status | Language |
 |------------|--------------|----------|
+| [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown |
 | [a-auswertung_fds_daten](https://github.com/bausteine-der-datenanalyse/a-auswertung_fds_daten) | ![Build](https://github.com/bausteine-der-datenanalyse/a-auswertung_fds_daten/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [a-Datenanalyse-mit-ChatGPT](https://github.com/bausteine-der-datenanalyse/a-Datenanalyse-mit-ChatGPT) | ![Build](https://github.com/bausteine-der-datenanalyse/a-Datenanalyse-mit-ChatGPT/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [a-energiedatenanalyse](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
@@ -10,7 +11,6 @@
 | [a-verkehrsdatenanalyse](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [bcd-bausteine-statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [bcd-modul-bo-mathematik-b](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b/actions/workflows/build_n_deploy.yml/badge.svg) | R |
-| [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown |
 | [m-einlesen-strukturierter-datensaetze](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze) | ![Build](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/build_n_deploy.yml/badge.svg) | Pseudocode |
