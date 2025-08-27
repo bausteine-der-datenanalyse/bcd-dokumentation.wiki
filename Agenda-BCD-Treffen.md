@@ -10,6 +10,7 @@
 3. Bochumer Bausteine
   - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. enthält nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
+  - LMS-Integration relevant für jocse-Artikel?
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
