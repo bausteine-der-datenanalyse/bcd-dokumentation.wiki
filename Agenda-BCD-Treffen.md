@@ -8,7 +8,7 @@
   - Umgang mit "schwierigen" Bausteinen: mglw. professioneller Übersetzungsdienst aus Restmitteln (Beschäftigungslücke BO?!) 
 
 3. Bochumer Bausteine
-  - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd
+  - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
