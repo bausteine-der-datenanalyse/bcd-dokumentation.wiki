@@ -24,3 +24,6 @@
 # Overview of the building blocks in English
 | Repository | Build-Status | Language |
 |------------|--------------|----------|
+| [w-python-minimal-en](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
+| [w-python-matplotlib-en](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
+| [w-python-numpy-grundlagen-en](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
