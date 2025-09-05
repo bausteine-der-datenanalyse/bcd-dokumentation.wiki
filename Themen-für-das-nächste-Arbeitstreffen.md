@@ -7,6 +7,8 @@
 2. Status w-python, w-pandas
   - fertig, kann Marc S. sich die Bausteine angucken? 
 
+3. Link m-einlesen-strukturierter-datensaetze
+
 **Treffen am 06.08.2025 13 Uhr (Protokoll: fällt aus :-) )**
 
 1. Rückblick aufs Projekt
