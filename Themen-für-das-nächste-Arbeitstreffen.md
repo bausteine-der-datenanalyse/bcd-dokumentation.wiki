@@ -8,6 +8,9 @@
   - fertig, kann Marc S. sich die Bausteine angucken? 
 
 3. Link m-einlesen-strukturierter-datensaetze
+  - die Repos vereinheitlichen (output, Unterstrich)?!
+    - a-energiedatenanalyse/output/book/
+    - m-einlesen-strukturierter-datensaetze/_book/
 
 **Treffen am 06.08.2025 13 Uhr (Protokoll: fällt aus :-) )**
 
