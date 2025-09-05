@@ -6,11 +6,18 @@
 
 2. Status w-python, w-pandas
   - fertig, kann Marc S. sich die Bausteine angucken? 
+  - w-pandas und w-python kann er sich angucken, w-python-minimal hat keine Priorität (wenn Zeit ist)
 
 3. Link m-einlesen-strukturierter-datensaetze
   - die Repos vereinheitlichen (output, Unterstrich)?!
     - a-energiedatenanalyse/output/book/
     - m-einlesen-strukturierter-datensaetze/_book/
+
+  - GitHub pages hat ein Problem mit den Unterstrichen am Anfang eines Ordnernamens
+    - der Unterstrich zeigt an, dass es keine eigenständige Datei ist, sondern, dass die Datei irgendwo eingelesen wird
+
+  - Marc passt die action an, dass die ReadMe bearbeitet werden kann, ohne dass der Baustein gerendert wird.
+
 
 **Treffen am 06.08.2025 13 Uhr (Protokoll: fällt aus :-) )**
 
