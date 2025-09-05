@@ -1,7 +1,7 @@
 ### Reihenfolge für das Protokoll: MP, FB, MF
 
 
-**Treffen am 05.09.2025 10 Uhr (Protokoll: MF)**
+**Treffen am 05.09.2025 10 Uhr (Protokoll: MP)**
 1. Aktuelles
 
 2. Status w-python, w-pandas
