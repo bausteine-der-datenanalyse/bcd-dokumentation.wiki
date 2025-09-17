@@ -11,6 +11,13 @@
   - Status Bausteine?
   - Status Übersetzung der Bausteine?
   - Status TIB AV (MP)
+    - Cloud-Vereichnis: https://tib.eu/cloud/s/gmLZ3jfRKyFm25P (ggf. über Frau L. neuen Link anfordern)
+    - Metadaten leicht(er) gemacht - eine Einführung
+       - Metadaten Generator: https://tib.eu/cloud/s/gmLZ3jfRKyFm25P 
+       - Name der XML muss Namen des Videos entsprechen (bspw. bildungsvideo.mp4 + bildungsvideo.xml)
+       - Vorlage a-energiedatenanalyse-intro.xml im Cloud-Verzeichnis
+    
+
 
 3. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
