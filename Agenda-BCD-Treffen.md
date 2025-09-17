@@ -16,6 +16,7 @@
        - Metadaten Generator: https://tib.eu/cloud/s/gmLZ3jfRKyFm25P 
        - Name der XML muss Namen des Videos entsprechen (bspw. bildungsvideo.mp4 + bildungsvideo.xml)
        - Vorlage a-energiedatenanalyse-intro.xml im Cloud-Verzeichnis
+       - Vollständige und handschriftlich unterschriebene Lizenzvereinbarung aller im Video zu sehenden Personen abgeben (bei Frau L.)
     
 
 
