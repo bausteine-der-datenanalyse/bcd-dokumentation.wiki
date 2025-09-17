@@ -5,9 +5,12 @@
 
 2. Projektstatus
   - Mit Franca aktive Phase bis Feb 2026.
-  - Status Bausteine
-  - Status Übersetzung der Bausteine
-  - Status TIB AV
+  - Aufwandspoker vom 12. Mai 2025
+<img width="945" height="531" alt="grafik" src="https://github.com/user-attachments/assets/f905cd77-5573-4733-bfb9-090397bd76df" />
+
+  - Status Bausteine?
+  - Status Übersetzung der Bausteine?
+  - Status TIB AV (MP)
 
 3. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
@@ -21,6 +24,9 @@
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
   - LMS-Integration relevant für jocse-Artikel?
   - einheitliches Namensschema auf der Übersichtsseite https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
+
+5. Terminfindung nächstes Präsenztreffen 
+
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
