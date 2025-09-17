@@ -18,22 +18,22 @@
        - Vorlage a-energiedatenanalyse-intro.xml im Cloud-Verzeichnis
        - Vollständige und handschriftlich unterschriebene Lizenzvereinbarung aller im Video zu sehenden Personen abgeben (bei Frau L.)
     
+3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS
 
-
-3. Übersetzung der Bausteine
+4. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich/wünschenswert
   - wenigstens 2-3 Anwendungsbausteine bis Abgabe, weitere Bausteine könnten nachfolgend übersetzt werden
     - ungefähre Zeitangabe brauche ich für den jocse-Artikel
   - Umgang mit "schwierigen" Bausteinen: mglw. professioneller Übersetzungsdienst aus Restmitteln (Beschäftigungslücke BO?!) 
 
-4. Bochumer Bausteine
+5. Bochumer Bausteine
   - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. enthält nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
   - LMS-Integration relevant für jocse-Artikel?
   - einheitliches Namensschema auf der Übersichtsseite https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
 
-5. Terminfindung nächstes Präsenztreffen 
+6. Terminfindung nächstes Präsenztreffen 
 
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
