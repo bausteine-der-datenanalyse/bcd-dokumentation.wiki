@@ -4,8 +4,12 @@
   - Verabschiedung Marc
 
 2. Projektstatus
+  - Kanban-Board: https://github.com/orgs/bausteine-der-datenanalyse/projects/2/views/6
+    - 4 to do
+    - 10 in progress
+    - 8 done
   - Mit Franca aktive Phase bis Feb 2026.
-  - Aufwandspoker vom 12. Mai 2025
+  - Aufwandspoker vom 12. Mai 2025 (mit Franca aktive Phase bis Feb 2026.)
 <img width="945" height="531" alt="grafik" src="https://github.com/user-attachments/assets/f905cd77-5573-4733-bfb9-090397bd76df" />
 
   - Status Bausteine?
