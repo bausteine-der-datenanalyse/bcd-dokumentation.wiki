@@ -12,7 +12,7 @@
   - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. enthält nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
   - LMS-Integration relevant für jocse-Artikel?
-  - einheitliches Namensschema auf der Übersichtsseite
+  - einheitliches Namensschema auf der Übersichtsseite https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
 Sprockhövel
