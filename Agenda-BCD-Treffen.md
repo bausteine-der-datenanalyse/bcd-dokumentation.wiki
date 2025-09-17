@@ -3,7 +3,7 @@
   - Begrüßung Franca
   - Verabschiedung Marc
 
-2. Projektstatus
+2. Projektstatus (MP)
   - Kanban-Board: https://github.com/orgs/bausteine-der-datenanalyse/projects/2/views/6
     - 4 to do
     - 10 in progress
