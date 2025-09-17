@@ -1,14 +1,22 @@
 **Treffen am 26.09.2025 online** 
 1. Aktuelles
+  - Begrüßung Franca
+  - Verabschiedung Marc
 
-2. Übersetzung der Bausteine
+2. Projektstatus
+  - Mit Franca aktive Phase bis Feb 2026.
+  - Status Bausteine
+  - Status Übersetzung der Bausteine
+  - Status TIB AV
+
+3. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich/wünschenswert
   - wenigstens 2-3 Anwendungsbausteine bis Abgabe, weitere Bausteine könnten nachfolgend übersetzt werden
     - ungefähre Zeitangabe brauche ich für den jocse-Artikel
   - Umgang mit "schwierigen" Bausteinen: mglw. professioneller Übersetzungsdienst aus Restmitteln (Beschäftigungslücke BO?!) 
 
-3. Bochumer Bausteine
+4. Bochumer Bausteine
   - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. enthält nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
   - LMS-Integration relevant für jocse-Artikel?
