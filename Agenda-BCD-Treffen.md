@@ -23,7 +23,7 @@
        - (Taktischer Tipp: XML in VS Code o. ä. bearbeiten)
        - Vollständige und handschriftlich unterschriebene Lizenzvereinbarung aller im Video zu sehenden Personen abgeben (bei Frau L.)
     
-3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS
+3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS, SA
 
 4. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
