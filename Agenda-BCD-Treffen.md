@@ -23,7 +23,12 @@
        - (Taktischer Tipp: XML in VS Code o. ä. bearbeiten)
        - Vollständige und handschriftlich unterschriebene Lizenzvereinbarung aller im Video zu sehenden Personen abgeben (bei Frau L.)
     
+  - Status Artikel jocse
+  - Status Ergebnisworkshop
+    - Auf welchen Kanälen kündigen wir den Workshop an?
+
 3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS, SA
+  - Teaser muss ggf. auf andere Plattform 
 
 4. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
