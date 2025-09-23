@@ -1,4 +1,38 @@
-### Reihenfolge für das Protokoll: MP, FB, MF
+### Reihenfolge für das Protokoll: MP, FH, MF
+
+
+**Treffen am tbd (Protokoll: FH)**
+1. Aktuelles
+
+2. Autorschaft Bausteine
+  - MF fehlt in w-python, w-python-minimal, w-pandas
+  - FH in allen Bausteinen ergänzen
+  - Ggf. in jedem Baustein Autorschaft ergänzen.
+  - SOLL:
+::: {.border #Lizenz}
+
+:::: {layout="[20, 80]"}
+![](skript/00-bilder/CC-BY.svg){fig-alt="Symbol des Lizenzhinweises Creative Commons BY"}
+
+Bausteine Computergestützter Datenanalyse von Lukas Arnold, Simone Arnold, Florian Bagemihl, Matthias Baitsch, Marc Fehr, Franca Hollmann, Maik Poetzsch und Sebastian Seipel. Methodenbaustein Datenfitting und Datenoptimierung von Maik Poetzsch und Simone Arnold ist lizensiert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Das Werk ist abrufbar auf [GitHub](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung). Ausgenommen von der Lizenz sind alle Logos Dritter und anders gekennzeichneten Inhalte. 2025
+
+::::
+
+Zitiervorschlag
+
+Arnold, Lukas, Simone Arnold, Florian Bagemihl, Matthias Baitsch, Marc Fehr, Franca Hollmann, Maik Poetzsch, und Sebastian Seipel. 2025. „Bausteine Computergestützter Datenanalyse. Methodenbaustein Datenfitting und Datenoptimierung. <https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierunge>.
+
+BibTeX-Vorlage
+
+```
+@misc{BCD-m-datenfittung-und-optimierung-2025,
+ title={Bausteine Computergestützter Datenanalyse.  Methodenbaustein Datenfitting und Datenoptimierung.},
+ author={Arnold, Lukas and Arnold, Simone and Bagemihl, Florian and Baitsch, Matthias and Fehr, Marc and Hollmann, Franca and Poetzsch, Maik and Seipel, Sebastian},
+ year={2025},
+ url={https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung}} 
+```
+
+:::
 
 
 **Treffen am 05.09.2025 10 Uhr (Protokoll: MP)**
