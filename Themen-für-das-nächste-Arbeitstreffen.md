@@ -8,7 +8,8 @@
   - MF fehlt in w-python, w-python-minimal, w-pandas
   - FH in allen Bausteinen ergänzen
   - Ggf. in jedem Baustein Autorschaft ergänzen.
-  - SOLL:
+  - Beispiel:
+
 ::: {.border #Lizenz}
 
 :::: {layout="[20, 80]"}
