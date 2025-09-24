@@ -28,7 +28,9 @@
     - Auf welchen Kanälen kündigen wir den Workshop an?
 
 3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS, SA
-  - Teaser muss ggf. auf andere Plattform 
+  - Ggf. auch für die Studis im Teaser erforderlich
+    - Option 1: Ausweichen auf andere Plattform
+    - Option 2: Lizenzvereinbarung einholen: Herr L., Frau V., Herr S.
 
 4. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
@@ -43,7 +45,12 @@
   - LMS-Integration relevant für jocse-Artikel?
   - einheitliches Namensschema auf der Übersichtsseite https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
 
-6. Terminfindung nächstes Präsenztreffen 
+6. Wo ist der Hilbert-Raum?
+  - Wuppertaler Skript zu Datenfitting: https://firedynamics.github.io/Vorlesung_Ingenieurinformatik/output/book/books/dataanalysis/interpolation.html
+  - Relevanz L2-Norm: https://de.wikipedia.org/wiki/Folgenraum#lp (Zugänglichkeit vs. Vollständigkeit)
+  - Autorschaft klären: Gesamtskript hat 13
+
+7. Terminfindung nächstes Präsenztreffen 
 
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
