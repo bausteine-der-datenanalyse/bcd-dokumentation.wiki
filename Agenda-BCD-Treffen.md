@@ -29,7 +29,7 @@
 
 3. Kurzfassung Projektteaser
 
-4. TIB Lizenzvereinbarung ausfüllen: MP (✓), MF, MS (✓), SA
+4. TIB Lizenzvereinbarung ausfüllen: MP (✓), MF (✓), MS (✓), SA
   - Ggf. auch für die Studis im Teaser erforderlich
     - Option 1: Ausweichen auf andere Plattform
     - Option 2: Lizenzvereinbarung einholen: Herr L., Frau V., Herr S.
