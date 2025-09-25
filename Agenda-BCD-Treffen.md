@@ -27,30 +27,32 @@
   - Status Ergebnisworkshop
     - Auf welchen Kanälen kündigen wir den Workshop an?
 
-3. TIB Lizenzvereinbarung ausfüllen: MP (✓), MF, MS (✓), SA
+3. Kurzfassung Projektteaser
+
+4. TIB Lizenzvereinbarung ausfüllen: MP (✓), MF, MS (✓), SA
   - Ggf. auch für die Studis im Teaser erforderlich
     - Option 1: Ausweichen auf andere Plattform
     - Option 2: Lizenzvereinbarung einholen: Herr L., Frau V., Herr S.
 
-4. Übersetzung der Bausteine
+5. Übersetzung der Bausteine
   - Projekttreffen 24.09.2024 Wuppertal: Übersetzung fertiger (Werkzeug- und Methoden-)Bausteine
   - Übersetzung aller Bausteine für Veröffentlichung in jocse erforderlich/wünschenswert
   - wenigstens 2-3 Anwendungsbausteine bis Abgabe, weitere Bausteine könnten nachfolgend übersetzt werden
     - ungefähre Zeitangabe brauche ich für den jocse-Artikel
   - Umgang mit "schwierigen" Bausteinen: mglw. professioneller Übersetzungsdienst aus Restmitteln (Beschäftigungslücke BO?!) 
 
-5. Bochumer Bausteine
+6. Bochumer Bausteine
   - Aktuell ohne Inhalt, bspw. a-sicherheitsanalyse ohne sicherheitsanalyse.qmd (bzw. enthält nur Musterlösung)
   - Vollständige Variante auf GitHub einstellen, ggf. fork für HSBO
   - LMS-Integration relevant für jocse-Artikel?
   - einheitliches Namensschema auf der Übersichtsseite https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
 
-6. Wo ist der Hilbert-Raum?
+7. Wo ist der Hilbert-Raum?
   - Wuppertaler Skript zu Datenfitting: https://firedynamics.github.io/Vorlesung_Ingenieurinformatik/output/book/books/dataanalysis/interpolation.html
   - Relevanz L2-Norm: https://de.wikipedia.org/wiki/Folgenraum#lp (Zugänglichkeit vs. Vollständigkeit)
   - Autorschaft klären: Gesamtskript hat 13
 
-7. Terminfindung nächstes Präsenztreffen 
+8. Terminfindung nächstes Präsenztreffen 
 
 
 **Treffen am 22. Juli 2025 09-11 Uhr Präsenz**
