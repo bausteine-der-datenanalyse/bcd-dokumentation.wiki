@@ -27,7 +27,7 @@
   - Status Ergebnisworkshop
     - Auf welchen Kanälen kündigen wir den Workshop an?
 
-3. TIB Lizenzvereinbarung ausfüllen: MP, MF, MS, SA
+3. TIB Lizenzvereinbarung ausfüllen: MP (✓), MF, MS (✓), SA
   - Ggf. auch für die Studis im Teaser erforderlich
     - Option 1: Ausweichen auf andere Plattform
     - Option 2: Lizenzvereinbarung einholen: Herr L., Frau V., Herr S.
