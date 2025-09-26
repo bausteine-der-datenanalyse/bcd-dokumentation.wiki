@@ -6,8 +6,8 @@
 2. Projektstatus (MP)
   - Kanban-Board: https://github.com/orgs/bausteine-der-datenanalyse/projects/2/views/6
     - 4 to do
-    - 10 in progress
-    - 8 done
+    - 7 in progress
+    - 11 done
   - Mit Franca aktive Phase bis Feb 2026.
   - Aufwandspoker vom 12. Mai 2025 (mit Franca aktive Phase bis Feb 2026.)
 <img width="500" height="300" alt="grafik" src="https://github.com/user-attachments/assets/f905cd77-5573-4733-bfb9-090397bd76df" />
