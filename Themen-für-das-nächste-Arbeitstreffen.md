@@ -6,7 +6,9 @@
 2. Fehlersuche https://bausteine-der-datenanalyse.github.io/m-sensordatenanalyse/output/book/
   - bestes Vorgehen für Aktualisierung der SciPy-Version
 
-3. Dies und das
+3. m-datenfitting baut kein book https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung
+
+4. Dies und das
 
   - m-datenfitting: zeit[1:] oder zeit[:-1] ?
   - Terminfenster Videodreh
