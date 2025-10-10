@@ -1,5 +1,16 @@
 ### Reihenfolge für das Protokoll: MP, FH, MF
 
+**Treffen am 10.10. (Protokoll: MP)**
+1. Aktuelles
+
+2. Fehlersuche https://bausteine-der-datenanalyse.github.io/m-sensordatenanalyse/output/book/
+  - bestes Vorgehen für Aktualisierung der SciPy-Version
+
+3. Dies und das
+
+  - m-datenfitting: zeit[1:] oder zeit[:-1] ?
+  - Terminfenster Videodreh
+  - Fahrplan jocse
 
 **Treffen am tbd (Protokoll: FH)**
 1. Aktuelles
