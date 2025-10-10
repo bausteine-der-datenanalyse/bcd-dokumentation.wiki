@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FH, MF
 
-**Treffen am 10.10. (Protokoll: MP)**
+**Treffen am 10.10.2025 (Protokoll: MP)**
 1. Aktuelles
 
 2. Fehlersuche https://bausteine-der-datenanalyse.github.io/m-sensordatenanalyse/output/book/
