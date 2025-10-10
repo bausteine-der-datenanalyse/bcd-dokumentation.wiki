@@ -4,15 +4,18 @@
 1. Aktuelles
 
 2. Fehlersuche https://bausteine-der-datenanalyse.github.io/m-sensordatenanalyse/output/book/
-  - bestes Vorgehen für Aktualisierung der SciPy-Version
+  - eine Div mit 4 Doppelpunkten eingeleitet
+  - bestes Vorgehen für Aktualisierung der SciPy-Version --> einfach lokal bauen
 
 3. m-datenfitting baut kein book https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung
+  - MF stellt die Action ein
 
 4. Dies und das
 
-  - m-datenfitting: zeit[1:] oder zeit[:-1] ?
-  - Terminfenster Videodreh
-  - Fahrplan jocse
+  - m-datenfitting: zeit[1:] oder zeit[:-1] ? --> eine Frage mit Tiefe, die Expertise aus dem Bereich der numerischen Modellierung erfordert
+  - Terminfenster Videodreh --> Videolabor angefragt
+  - Fahrplan jocse --> Fokus auf Bausteine und Prozesse für Python
+  - engl. Bausteine pushen --> A. wird noch mal erinnert
 
 **Treffen am tbd (Protokoll: FH)**
 1. Aktuelles
