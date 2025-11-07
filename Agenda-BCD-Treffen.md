@@ -1,3 +1,14 @@
+**Treffen am 14.11.2025, 11:30 Uhr online** 
+1. Aktuelles
+
+2. Projektstatus (MP)
+- Status Übersetzung Bausteine
+- Einpassung Bochumer Bausteine in die Projektstruktur (?!)
+
+3. Generalprobe Abschlussworkshop
+
+4. Terminfindung nächstes Treffen
+
 **Treffen am 26.09.2025 online** 
 1. Aktuelles
   - Begrüßung Franca
