@@ -2,8 +2,9 @@
 1. Aktuelles
 
 2. Projektstatus (MP)
-- Status Übersetzung Bausteine
+- Status Übersetzung Bausteine --> pushen
 - Einpassung Bochumer Bausteine in die Projektstruktur (?!)
+- Projektabschlussbericht --> bis 12. Dez. Sachstandsberichte der Standorte ausfüllen
 
 3. Generalprobe Abschlussworkshop
 
