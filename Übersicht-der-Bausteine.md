@@ -21,6 +21,9 @@
 | [a-sicherheitsanalyse](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [a-verkehrsdatenanalyse](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 
+# Beispiele für Lernpfade
+*to do (mit etwas Beschreibungstext)*
+
 # Overview of the building blocks in English
 | Repository | Build-Status | Language |
 |------------|--------------|----------|
