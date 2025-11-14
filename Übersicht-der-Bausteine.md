@@ -18,8 +18,9 @@
 | [m-sensordatenanalyse](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [a-auswertung-fds-daten](https://github.com/bausteine-der-datenanalyse/a-auswertung-fds-daten) | ![Build](https://github.com/bausteine-der-datenanalyse/a-auswertung-fds-daten/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [a-energiedatenanalyse](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
-| [a-sicherheitsanalyse](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
-| [a-verkehrsdatenanalyse](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-verkehrsdatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [**to do** a-sicherheitsanalyse](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/a-sicherheitsanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [**to do** a-unfalltypenkarten](https://github.com/bausteine-der-datenanalyse/a-unfalltypenkarten) | ![Build](https://github.com/bausteine-der-datenanalyse/a-unfalltypenkarten/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [**to do** a-verkehrsmengen](https://github.com/bausteine-der-datenanalyse/a-verkehrsmengen) | ![Build](https://github.com/bausteine-der-datenanalyse/a-verkehrsmengen/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 
 # Beispiele für Lernpfade
 *to do (mit etwas Beschreibungstext)*
