@@ -23,7 +23,11 @@
 | [**to do** a-verkehrsmengen](https://github.com/bausteine-der-datenanalyse/a-verkehrsmengen) | ![Build](https://github.com/bausteine-der-datenanalyse/a-verkehrsmengen/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 
 # Beispiele für Lernpfade
-*to do (mit etwas Beschreibungstext)*
+| Lernpfad | Beschreibung    | verwendete Bausteine |
+|----------|-----------------|----------|
+|[Ingenieurinformatik](https://github.com/FireDynamics/Vorlesung_Ingenieurinformatik)| In der Vorlesung werden Grundkenntnisse der Informationstechnologie und die mathematischen Grundlagen wichtiger numerischer Verfahren vermittelt. Studierende lernen Problemstellungen aus verschiedenen Anwendungsbereichen mathematisch zu abstrahieren, diese mit numerischen Methoden und Algorithmen zu lösen und die Ergebnisse graphisch aufzubereiten.  | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal), [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib), [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen), [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) |
+
+**to-do: a-algorithmen**
 
 # Overview of the building blocks in English
 | Repository | Build-Status | Language |
