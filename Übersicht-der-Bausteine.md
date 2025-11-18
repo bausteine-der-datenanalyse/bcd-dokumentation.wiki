@@ -14,7 +14,7 @@
 | [Werkzeugbausteine R](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r) umfassen  | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | ↳ [w-erste-schritte](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
 | ↳ [w-ggplot2](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
-| [Methodenbausteine Statistik umfassen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik)| ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [Methodenbausteine Statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik) umfassen | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) | ![Build](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [m-einlesen-strukturierter-datensaetze](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze) | ![Build](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [m-sensordatenanalyse](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
