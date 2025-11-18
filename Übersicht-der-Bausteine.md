@@ -11,8 +11,8 @@
 | [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
-| [bcd-bausteine-statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik) (**ins Namensschema einfügen**) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
-| [bcd-modul-bo-mathematik-b](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b) (**ins Namensschema einfügen**) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b/actions/workflows/build_n_deploy.yml/badge.svg) | R |
+| [Werkzeugbausteine R](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [Methodenbausteine Statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik)| ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) | ![Build](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [m-einlesen-strukturierter-datensaetze](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze) | ![Build](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [m-sensordatenanalyse](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse) | ![Build](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
@@ -26,6 +26,8 @@
 | Lernpfad | Beschreibung    | verwendete Bausteine |
 |----------|-----------------|----------|
 |[Ingenieurinformatik](https://github.com/FireDynamics/Vorlesung_Ingenieurinformatik) **Python** | In der Vorlesung werden Grundkenntnisse der Informationstechnologie und die mathematischen Grundlagen wichtiger numerischer Verfahren vermittelt. Studierende lernen Problemstellungen aus verschiedenen Anwendungsbereichen mathematisch zu abstrahieren, diese mit numerischen Methoden und Algorithmen zu lösen und die Ergebnisse graphisch aufzubereiten.  | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal), [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib), [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen), [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) |
+|[Mathematik B](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b) **R** | In der Vorlesung werden Grundkenntnisse der Statistik und der Datenanalyse mit dem Programm R vermittelt. to do | to do |
+
 
 **to-do: a-algorithmen klären, numerik klären**
 
