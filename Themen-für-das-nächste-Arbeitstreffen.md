@@ -1,5 +1,13 @@
 ### Reihenfolge für das Protokoll: MP, FH, MF
 
+**Treffen am xx.xx.2025**
+1. Aktuelles
+
+2. Übersicht der Bausteine
+- Reihenfolge: alphabetisch, thematisch (nach Hochschule), ?
+- Spalte Build-Status: Relevanz (auch für Externe)?
+
+
 **Treffen am 10.10.2025 (Protokoll: MP)**
 1. Aktuelles
 
