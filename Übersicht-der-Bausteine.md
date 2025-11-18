@@ -27,11 +27,9 @@
 # Beispiele für Lernpfade
 | Lernpfad | Beschreibung    | verwendete Bausteine |
 |----------|-----------------|----------|
-|[Ingenieurinformatik](https://github.com/FireDynamics/Vorlesung_Ingenieurinformatik) **Python** | In der Vorlesung werden Grundkenntnisse der Informationstechnologie und die mathematischen Grundlagen wichtiger numerischer Verfahren vermittelt. Studierende lernen Problemstellungen aus verschiedenen Anwendungsbereichen mathematisch zu abstrahieren, diese mit numerischen Methoden und Algorithmen zu lösen und die Ergebnisse graphisch aufzubereiten.  | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal), [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib), [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen), [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) |
+|[Ingenieurinformatik](https://github.com/FireDynamics/Vorlesung_Ingenieurinformatik) **Python** | In der Vorlesung werden Grundkenntnisse der Informationstechnologie und die mathematischen Grundlagen wichtiger numerischer Verfahren vermittelt. Studierende lernen Problemstellungen aus verschiedenen Anwendungsbereichen mathematisch zu abstrahieren, diese mit numerischen Methoden und Algorithmen zu lösen und die Ergebnisse graphisch aufzubereiten.  | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal), [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib), [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen), [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) 
+**to-do: a-algorithmen klären, numerik klären** |
 |[Mathematik B](https://github.com/bausteine-der-datenanalyse/bcd-modul-bo-mathematik-b) **R** | In der Veranstaltung werden Grundkenntnisse der Statistik und moderne Methoden der computergestützten Datenanalyse vermittelt. Studierende lernen komplexe Datensätze aus dem Bereich Bau- und Umweltingenieurwesen zu analysieren, statistische Zusammenhänge zu quantifizieren und Ergebnisse mit R und dem Tidyverse professionell zu visualisieren und zu kommunizieren. | [Werkzeugbausteine R](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r), [Methodenbausteine Statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik) |
-
-
-**to-do: a-algorithmen klären, numerik klären**
 
 # Overview of the building blocks in English
 | Repository | Build-Status | Language |
