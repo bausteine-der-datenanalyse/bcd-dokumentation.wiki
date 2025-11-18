@@ -11,7 +11,7 @@
 | [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
-| [Werkzeugbausteine R] umfassen (https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/actions/workflows/build_n_deploy.yml/badge.svg) | R|
+| [Werkzeugbausteine R](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r) umfassen  | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | ↳ [w-erste-schritte](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
 | ↳ [w-ggplot2](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
 | [Methodenbausteine Statistik umfassen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik)| ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
