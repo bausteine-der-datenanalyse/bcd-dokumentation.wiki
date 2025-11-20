@@ -12,8 +12,21 @@
 | [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [Werkzeugbausteine R](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r) umfassen  | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/actions/workflows/build_n_deploy.yml/badge.svg) | R|
-| ↳ [w-erste-schritte](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-erste-schritte-in-r](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte/actions/workflows/main.yml/badge.svg) | R|
 | ↳ [w-ggplot2](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-einzelne-merkmale](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-kenngroessen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-dichtekurven-und-normalverteilungen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-zwei-merkmale](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-plots-aufbereiten](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-grundlagen-r](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-daten-einlesen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-daten-aufbereiten](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-raeumliche-daten](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-mehrere-datensaetze](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-rdwd-verwenden](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-lineare-trends](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
+| ↳ [w-zeitreihen](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-r/tree/main/w-erste-schritte) | ![Build](https://...) | R|
 | [Methodenbausteine Statistik](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik) umfassen | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-bausteine-statistik/actions/workflows/build_n_deploy.yml/badge.svg) | R|
 | [m-datenfitting-und-optimierung](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung) | ![Build](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
 | [m-einlesen-strukturierter-datensaetze](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze) | ![Build](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze/actions/workflows/build_n_deploy.yml/badge.svg) | Python |
