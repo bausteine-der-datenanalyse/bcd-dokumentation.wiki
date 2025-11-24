@@ -1,11 +1,23 @@
 ### Reihenfolge für das Protokoll: MP, FH, MF
 
-**Treffen am xx.xx.2025**
+**Treffen am 28.11.2025**
 1. Aktuelles
 
 2. Übersicht der Bausteine
 - Reihenfolge: alphabetisch, thematisch (nach Hochschule), ?
 - Spalte Build-Status: Relevanz (auch für Externe)?
+- Spalte ECTS: hinzugefügt, ergänzen
+
+3. Sachstandsbericht
+- Vorlage von MP - was ist noch zu ergänzen?
+  - Beobachtungen der anderen Hochschulen zum Lernerfolg der Studenten ergänzen
+  - Status Videos in Bochumer Bausteinen ergänzen
+  - Begleitmaterial BO: Welche Bausteine gibt es, nach welchem Konzept sind sie strukturiert und wie werden Lernpfade erstellt
+  - Beschreibung für das Skript zum Erstellen der Lernpfade aus Pythonbausteinen (MF)
+  - BUW Zeitschätzung für Übersetzung der Bausteine ergänzen (MF / LA)
+
+4. TIB Av
+- Bochumer Bausteinvideos hochladen
 
 
 **Treffen am 10.10.2025 (Protokoll: MP)**
