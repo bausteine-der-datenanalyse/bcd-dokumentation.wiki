@@ -4,7 +4,7 @@
 
 | Repository | Build-Status | Language | ECTS |
 |------------|--------------|----------| -----|
-| [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown |      |
+| [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown | - |
 | [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/main.yml/badge.svg) | Pseudocode | 1/3 |
 | [w-python](https://github.com/bausteine-der-datenanalyse/w-python) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
 | [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 2/3 |
