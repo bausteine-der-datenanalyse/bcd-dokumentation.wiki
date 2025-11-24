@@ -1,6 +1,6 @@
 ### Reihenfolge für das Protokoll: MP, FH, MF
 
-**Treffen am 28.11.2025**
+**Treffen am 28.11.2025 (Protokoll MF)**
 1. Aktuelles
 
 2. Übersicht der Bausteine
@@ -16,7 +16,7 @@
   - Beschreibung für das Skript zum Erstellen der Lernpfade aus Pythonbausteinen (MF)
   - BUW Zeitschätzung für Übersetzung der Bausteine ergänzen (MF / LA)
 
-4. TIB Av
+4. TIB AV
 - Bochumer Bausteinvideos hochladen
 
 
