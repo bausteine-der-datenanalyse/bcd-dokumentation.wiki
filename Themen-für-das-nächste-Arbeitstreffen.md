@@ -2,7 +2,8 @@
 
 **Treffen am 28.11.2025 (Protokoll MF)**
 1. Aktuelles
-
+- Evaluation FH Dortmund nicht erreichbar
+ 
 2. Übersicht der Bausteine
 - Reihenfolge: alphabetisch, thematisch (nach Hochschule), ?
 - Spalte Build-Status: Relevanz (auch für Externe)?
