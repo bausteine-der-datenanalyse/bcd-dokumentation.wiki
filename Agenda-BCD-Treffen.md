@@ -1,3 +1,8 @@
+**Treffen am 16.01.2026, 13:00 Uhr online** 
+1. Aktuelles
+
+2. Projektstatus (MP)
+
 **Treffen am 14.11.2025, 11:30 Uhr online** 
 1. Aktuelles
 
