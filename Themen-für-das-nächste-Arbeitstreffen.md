@@ -7,7 +7,7 @@
 2. Übersicht der Bausteine
 - Reihenfolge: alphabetisch, thematisch (nach Hochschule), ?
 - Spalte Build-Status: Relevanz (auch für Externe)?
-- Spalte ECTS: hinzugefügt, ergänzen
+- Spalte ECTS: hinzugefügt, ergänzen = Begleitmaterial (?!)
 
 3. Sachstandsbericht
 - Vorlage von MP - was ist noch zu ergänzen?
