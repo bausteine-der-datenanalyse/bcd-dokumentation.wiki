@@ -20,6 +20,9 @@
 4. TIB AV
 - Bochumer Bausteinvideos hochladen
 
+5. Übersichtsrepo der Bausteine anlegen "einmal alles bitte"
+- für R entbehrlich, da es bereits Bausteinsammlungen gibt (?!)
+- für Python
 
 **Treffen am 10.10.2025 (Protokoll: MP)**
 1. Aktuelles
