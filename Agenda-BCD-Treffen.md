@@ -3,6 +3,11 @@
 
 2. Projektstatus (MP)
 
+3. Vergabe ECTS-Punkte für die Bausteine
+- https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
+
+4. Projektabschlussbericht
+
 **Treffen am 14.11.2025, 11:30 Uhr online** 
 1. Aktuelles
 
