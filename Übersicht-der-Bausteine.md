@@ -7,7 +7,7 @@
 | [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown | - |
 | [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/main.yml/badge.svg) | Pseudocode | 1/3 |
 | [w-python](https://github.com/bausteine-der-datenanalyse/w-python) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
-| [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 2/3 |
+| [w-python-minimal](https://github.com/bausteine-der-datenanalyse/w-python-minimal) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
 | [w-python-matplotlib](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
 | [w-python-numpy-grundlagen](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
 | [w-pandas](https://github.com/bausteine-der-datenanalyse/w-pandas) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
@@ -51,6 +51,6 @@
 # Overview of the building blocks in English
 | Repository | Build-Status | Language | ECTS |
 |------------|--------------|----------| -----|
-| [w-python-minimal-en](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 2/3 |
+| [w-python-minimal-en](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
 | [w-python-matplotlib-en](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3  |
 | [w-python-numpy-grundlagen-en](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
