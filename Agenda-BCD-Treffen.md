@@ -7,7 +7,7 @@
 - https://github.com/bausteine-der-datenanalyse/bcd-dokumentation/wiki/%C3%9Cbersicht-der-Bausteine
 
 4. Projektabschlussbericht
-- Sciebo-Link
+- Sciebo-Link: https://fh-dortmund.sciebo.de/s/egxiJKR5QLDG4Po
 
 5. Terminfindung Projektabschlusstreffen
 
