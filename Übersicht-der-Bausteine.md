@@ -2,8 +2,8 @@
 
 # Übersicht der deutschsprachigen Bausteine
 
-| Repository | Build-Status (weglassen?) | Language | Geschätzte Bearbeitungszeit (in Stunden) | ECTS |
-|------------|---------------------------|----------| -----------------------------------------| -----|
+| Repository | Build-Status | Language | Geschätzte Bearbeitungszeit (in Stunden) | ECTS |
+|------------|--------------|----------| -----------------------------------------| -----|
 | [bcd-styleguide](https://github.com/bausteine-der-datenanalyse/bcd-styleguide) | ![Build](https://github.com/bausteine-der-datenanalyse/bcd-styleguide/actions/workflows/build_n_deploy.yml/badge.svg) | Markdown | - | - |
 | [w-pseudocode](https://github.com/bausteine-der-datenanalyse/w-pseudocode) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode/actions/workflows/main.yml/badge.svg) | Pseudocode | 10 | 1/3 |
 | [w-python](https://github.com/bausteine-der-datenanalyse/w-python) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 30 | 1 |
