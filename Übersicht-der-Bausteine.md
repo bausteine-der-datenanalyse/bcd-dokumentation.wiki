@@ -51,6 +51,16 @@
 # Overview of the building blocks in English
 | Repository | Build-Status | Language | ECTS |
 |------------|--------------|----------| -----|
+| [w-pseudocode-en](https://github.com/bausteine-der-datenanalyse/w-pseudocode-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pseudocode-en/actions/workflows/main.yml/badge.svg) | Pseudocode | 1/3 |
+| [w-python-en](https://github.com/bausteine-der-datenanalyse/w-python-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
 | [w-python-minimal-en](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-minimal-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
-| [w-python-matplotlib-en](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3  |
+| [w-python-matplotlib-en](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-matplotlib-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
 | [w-python-numpy-grundlagen-en](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-python-numpy-grundlagen-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
+| [w-pandas-en](https://github.com/bausteine-der-datenanalyse/w-pandas-en) | ![Build](https://github.com/bausteine-der-datenanalyse/w-pandas-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
+| [m-datenfitting-und-optimierung-en](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung-en) | ![Build](https://github.com/bausteine-der-datenanalyse/m-datenfitting-und-optimierung-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1/3 |
+| [m-einlesen-strukturierter-datensaetze-en](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze-en) | ![Build](https://github.com/bausteine-der-datenanalyse/m-einlesen-strukturierter-datensaetze-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
+| [m-sensordatenanalyse-en](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse-en) | ![Build](https://github.com/bausteine-der-datenanalyse/m-sensordatenanalyse-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
+| [m-numerik-en](https://github.com/bausteine-der-datenanalyse/m-numerik-en) | ![Build](https://github.com/bausteine-der-datenanalyse/m-numerik-en/actions/workflows/build_n_deploy.yaml/badge.svg) | Python | ? |
+| [m-analyse-von-zeitdaten-en](https://github.com/bausteine-der-datenanalyse/m-analyse-von-zeitdaten-en) | ![Build](https://github.com/bausteine-der-datenanalyse/m-analyse-von-zeitdaten-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | ? |
+| [a-auswertung-fds-daten-en](https://github.com/bausteine-der-datenanalyse/a-auswertung-fds-daten-en) | ![Build](https://github.com/bausteine-der-datenanalyse/a-auswertung-fds-daten-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
+| [a-energiedatenanalyse-en](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse-en) | ![Build](https://github.com/bausteine-der-datenanalyse/a-energiedatenanalyse-en/actions/workflows/build_n_deploy.yml/badge.svg) | Python | 1 |
